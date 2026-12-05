@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Drive-Kompaktfassung ist einziger Speicherort
+Kontext:      Der Nutzer stellt klar: „Tokio 2027 – Orte.md“ wird nicht mit GitHub synchronisiert, der einzige Speicherort ist der Drive-Ordner „Tokyo“. Die Datei ist aus `quelle/orte.json` ableitbar, aber nicht im Repository gesichert.
+Entscheidung: Vor jedem Ersetzen die aktuelle Drive-Datei lesen und gegen die frisch erzeugte vergleichen, damit Handänderungen nicht überschrieben werden. Alte Dateien nur in den Papierkorb, nie löschen. Ersetzen nur auf Zuruf. Regel steht in `CLAUDE.md`.
+Alternativen: Datei zusätzlich ins Repository legen (nicht gewünscht), Datei nur noch von Hand pflegen (offen, siehe Rückfrage).
+Folgen:       Drive-Papierkorb ist die einzige Versionssicherung. Aktueller Stand: ID `1Uy7MMv9Pfs0zypHZ47Yp58jkiLMQ7MWg`, seit dem Hochladen am 25.11.2026 unverändert (Größe und Änderungszeit geprüft).
+
 ## 2026-11-25 · Kompaktfassung mit Beschreibungen
 Kontext:      Die Drive-Kompaktfassung war eine Tabelle ohne Beschreibungen, die Warnungen zu Unicorn Gundam und ART AQUARIUM waren dort nicht sichtbar.
 Entscheidung: `tools/orte_md.py --kompakt` erzeugt statt der Tabellen eine Liste je Bezirk: Name, Kategorie, Bewertung, Maps-Link, darunter die Beschreibung. Adressen, Webseiten und Tabelog-Links bleiben in `orte.md`.
