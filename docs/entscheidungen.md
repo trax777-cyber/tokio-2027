@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Drive-Kompaktfassung: nur neue Orte ergänzen
+Kontext:      Der Nutzer will die Drive-Datei nicht mehr komplett neu erzeugen lassen, sondern nur um neue Orte ergänzen, der Rest soll unberührt bleiben. Maps-Links, die er im Chat einfügt, sollen in die App und in diese Datei.
+Entscheidung: Neues Werkzeug `tools/kompakt_ergaenzen.py` fügt Einträge im Format des Generators in die passende Bezirksgruppe ein (Sortierung nach Kategorie und Name), erhöht den Gruppenzähler und aktualisiert Datum und Gesamtzahl in der Kopfzeile, überspringt vorhandene Orte (gleiche Maps-ID). Ablauf: Drive-Datei holen, ergänzen, neue Datei anlegen, alte in den Papierkorb. Ersetzt die frühere Regel „nur auf Zuruf ersetzen“ für diesen Fall. Der Test mit entfernten und wieder ergänzten Einträgen gibt bis auf die Zähler dieselbe Datei wie der Generator.
+Alternativen: Datei komplett neu erzeugen (verworfen: überschreibt Handänderungen), Einträge von Hand einfügen (verworfen: fehleranfällig bei 100 KB).
+Folgen:       Nachträgliche Änderungen an bestehenden Orten (neue Beschreibung, Warnungen) landen nicht mehr automatisch in der Drive-Datei. Die Kopfzeile ändert sich bei jeder Ergänzung (Datum, Anzahl), das ist die einzige Änderung außerhalb der neuen Einträge.
+
 ## 2026-12-05 · Drive-Kompaktfassung ist einziger Speicherort
 Kontext:      Der Nutzer stellt klar: „Tokio 2027 – Orte.md“ wird nicht mit GitHub synchronisiert, der einzige Speicherort ist der Drive-Ordner „Tokyo“. Die Datei ist aus `quelle/orte.json` ableitbar, aber nicht im Repository gesichert.
 Entscheidung: Vor jedem Ersetzen die aktuelle Drive-Datei lesen und gegen die frisch erzeugte vergleichen, damit Handänderungen nicht überschrieben werden. Alte Dateien nur in den Papierkorb, nie löschen. Ersetzen nur auf Zuruf. Regel steht in `CLAUDE.md`.
