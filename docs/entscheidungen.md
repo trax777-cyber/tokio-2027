@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Drive-Datei und Datenbank müssen immer identisch sein
+Kontext:      Der Nutzer verlangt, dass der Drive-Datenstand immer mit dem GitHub-Datenstand übereinstimmt. Bisher wurden nur neue Orte ergänzt, Änderungen an bestehenden Orten (Beschreibungen, Warnungen) wären in Drive verloren gegangen.
+Entscheidung: `tools/kompakt_ergaenzen.py` bekommt `--abgleich` (vergleicht Drive-Datei und `quelle/orte.json`, Exit 1 bei Abweichung) und `--ersetze` (ersetzt nur die Einträge geänderter Orte an Ort und Stelle). Nach jeder Änderung an der Datenbank wird abgeglichen, ergänzt oder ersetzt und erneut abgeglichen. Abweichungen, die nicht von meiner Änderung kommen (Handänderung in Drive), werden gemeldet statt überschrieben. Die Regel „nur neue Orte ergänzen“ gilt damit nicht mehr strikt: Einträge geänderter Orte werden ersetzt, der Rest bleibt unangetastet.
+Alternativen: Datei jedes Mal komplett neu erzeugen (verworfen: überschreibt Handänderungen), Abgleich nur auf Zuruf (verworfen: Stand würde auseinanderlaufen).
+Folgen:       Aktueller Stand geprüft: 204 Orte in Repo und Drive, keine Abweichung, die Drive-Datei (ID `1Uy7MMv9Pfs0zypHZ47Yp58jkiLMQ7MWg`) ist seit 25.11.2026 unverändert. Entfernte Orte müssen von Hand aus der Datei gestrichen werden. Für Handänderungen des Nutzers in Drive gibt es keine automatische Zusammenführung.
+
 ## 2026-12-05 · Jeder neue Ort wird sofort ins Repository gepusht
 Kontext:      Der Nutzer liest die App am Handy über GitHub Pages und will neue Orte sofort sehen.
 Entscheidung: Nach jedem hinzugefügten Ort (jedem Maps-Link) sofort bauen, testen, committen und auf `main` pushen, nicht sammeln. Datenbank und gebaute Dateien liegen im selben Commit. Danach die Drive-Ergänzung. Regel steht in `CLAUDE.md`.

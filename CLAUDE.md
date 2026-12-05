@@ -11,8 +11,13 @@
 - Google Drive (Ordner „Tokyo“, ID `1EQibKV8NZg-K7Gs_1C3iePJjIRc6Kr9e`): die Datei „Tokio 2027 – Orte.md“ ist die kompakte Fassung.
   Sie wird mit `python3 tools/orte_md.py --kompakt <pfad>` erzeugt. Die Drive-Anbindung kann Dateien nicht überschreiben:
   alte Datei in den Papierkorb, neue mit gleichem Titel anlegen (`disableConversionToGoogleType: true`).
-  Die Drive-Datei wird nicht mit GitHub synchronisiert und liegt nirgends sonst (nicht im Repository). Sie wird nicht mehr komplett neu erzeugt, nur um neue Orte ergänzt, der Rest bleibt unangetastet.
-  Schickt der Nutzer Google-Maps-Links: Ort in die App aufnehmen (siehe oben) und danach in die Drive-Datei ergänzen: aktuelle Datei mit `download_file_content` holen, `python3 tools/kompakt_ergaenzen.py <drive.md> <neu.md> <id-präfix> ...` ausführen (sortiert in die Bezirksgruppe ein, ändert nur Gruppenzähler und Kopfzeile), neue Datei mit gleichem Titel anlegen (Größe prüfen), alte in den Papierkorb (dort liegt die einzige Sicherung, nie endgültig löschen). Ohne neue Orte nichts an der Drive-Datei tun.
+  Die Drive-Datei wird nicht mit GitHub synchronisiert und liegt nirgends sonst (nicht im Repository). **Ihr Datenstand muss immer identisch mit `quelle/orte.json` sein** (gleiche Orte, gleiche Einträge). Handänderungen an der Drive-Datei sonst nicht überschreiben.
+  Nach jeder Änderung an `quelle/orte.json` (neuer Ort aus einem Google-Maps-Link, geänderte Beschreibung, Entfernen) im selben Arbeitsgang:
+  1. Aktuelle Drive-Datei mit `download_file_content` holen.
+  2. `python3 tools/kompakt_ergaenzen.py --abgleich <drive.md>` zeigt Abweichungen zur Datenbank (fehlt, nur in Drive, Inhalt abweichend).
+  3. Neue Orte: `python3 tools/kompakt_ergaenzen.py <drive.md> <neu.md> <id-präfix> ...` (sortiert in die Bezirksgruppe ein, ändert nur Gruppenzähler und Kopfzeile). Geänderte Orte: `--ersetze <drive.md> <neu.md> <id-präfix> ...` ersetzt nur deren Eintrag. Entfernte Orte: den Eintrag in der Datei von Hand streichen und Zähler anpassen.
+  4. `--abgleich` auf `<neu.md>` muss „0“ zeigen. Neue Datei mit gleichem Titel anlegen (Größe prüfen), alte in den Papierkorb (dort liegt die einzige Sicherung, nie endgültig löschen).
+  Zeigt der Abgleich Abweichungen, die nicht von meiner Änderung stammen (z. B. Handänderung des Nutzers in Drive), nicht überschreiben, sondern dem Nutzer melden und fragen.
 - Ortsdaten wie Sterne, Typ und Adresse: Google Maps per Playwright laden (Chromium mit `proxy: {server: $HTTPS_PROXY}`, Seite `https://www.google.com/maps/place/<Name>/data=!4m2!3m1!1s<hex>:<hex>?hl=en`, etwa 20 s warten, `innerText` lesen). Das klappt nicht immer (ERR_TOO_MANY_RETRIES), dann einzeln wiederholen.
   Koordinaten: aus `!3d…!4d…` im aufgelösten Link, sonst aus dem Plus Code der Seite.
 - Design: `docs/design-guidelines.md` (Ist und Soll), `docs/design-beispiele.html` (Beispielseite), `docs/entscheidungen.md` (Entscheidungsprotokoll).

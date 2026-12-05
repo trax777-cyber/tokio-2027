@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Ergänzt die Drive-Kompaktfassung um neue Orte, ohne den Rest anzufassen.
 
-Aufruf: python3 tools/kompakt_ergaenzen.py <drive-datei.md> <ausgabe.md> <id-präfix> [<id-präfix> ...]
+Aufruf:
+  python3 tools/kompakt_ergaenzen.py <drive-datei.md> <ausgabe.md> <id-präfix> [...]   neue Orte ergänzen
+  python3 tools/kompakt_ergaenzen.py --ersetze <drive-datei.md> <ausgabe.md> <id-präfix> [...]   Einträge bestehender Orte an Ort und Stelle ersetzen
+  python3 tools/kompakt_ergaenzen.py --abgleich <drive-datei.md>   vergleicht Drive-Datei und quelle/orte.json (Exit 1 bei Abweichung)
 Beispiel: python3 tools/kompakt_ergaenzen.py drive.md neu.md 204 205
 
 Je Ort wird ein Eintrag im selben Format wie `orte_md.py --kompakt` in die passende Gruppe (Bezirk) einsortiert
@@ -36,7 +39,39 @@ def schluessel(zeile):
     m = re.match(r"- \*\*(.+?)\*\* · ([^·]+?)(?: · |$)", zeile)
     return (m.group(2).strip(), m.group(1).lower()) if m else None
 
+def eintraege(zeilen):
+    """cid -> (Start, Ende) der Eintragszeilen in der Datei"""
+    r = {}
+    for n, z in enumerate(zeilen):
+        m = re.match(r"- \*\*.+\[Maps\]\((.+?)\)$", z)
+        if m:
+            e = n + 1
+            while e < len(zeilen) and zeilen[e].startswith("  "): e += 1
+            r[m.group(1)] = (n, e)
+    return r
+
+def abgleich(quelle):
+    zeilen = pathlib.Path(quelle).read_text(encoding="utf-8").split("\n")
+    vorhanden = eintraege(zeilen); soll = {maps(d["googleUrl"]): d for d in data.values()}
+    fehlt = [d["name"] for c, d in soll.items() if c not in vorhanden]
+    zuviel = [c for c in vorhanden if c not in soll]
+    anders = [d["name"] for c, d in soll.items() if c in vorhanden and zeilen[vorhanden[c][0]:vorhanden[c][1]] != eintrag(d)]
+    print(f"Repo: {len(soll)} Orte, Drive-Datei: {len(vorhanden)} Einträge")
+    for t, l in (("fehlt in Drive", fehlt), ("nur in Drive", zuviel), ("Inhalt abweichend", anders)):
+        print(f"{t}: {len(l)}" + ("" if not l else " -> " + "; ".join(l)))
+    sys.exit(0 if not (fehlt or zuviel or anders) else 1)
+
+def ersetze(quelle, ziel, ids):
+    zeilen = pathlib.Path(quelle).read_text(encoding="utf-8").split("\n")
+    for i in ids:
+        d = data[i.split("-")[0]]; c = maps(d["googleUrl"]); v = eintraege(zeilen)
+        if c not in v: print(f"nicht gefunden (erst ergänzen): {d['name']}"); continue
+        a, b = v[c]; zeilen[a:b] = eintrag(d); print(f"ersetzt: {d['name']}")
+    pathlib.Path(ziel).write_text("\n".join(zeilen), encoding="utf-8")
+
 def main():
+    if sys.argv[1] == "--abgleich": abgleich(sys.argv[2])
+    if sys.argv[1] == "--ersetze": ersetze(sys.argv[2], sys.argv[3], sys.argv[4:]); return
     quelle, ziel, ids = sys.argv[1], sys.argv[2], sys.argv[3:]
     zeilen = pathlib.Path(quelle).read_text(encoding="utf-8").split("\n")
     text = "\n".join(zeilen)
