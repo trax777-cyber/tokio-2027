@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Eigene Kategorie „Supermarkt“
+Kontext:      Life Supermarket (199) und Ito-Yokado Kiba (200) standen unter „Shop“. Für Alltagseinkäufe auf der Reise (Lebensmittel, Getränke) ist ein eigener Filter schneller als die Suche in 50 Shops.
+Entscheidung: Neue Kategorie „Supermarkt“ mit Zeichen 買, Gruppe „Shops & Sehenswertes“ (Indigo, Quadrat auf der Karte). Zwei Orte umgestellt, Filterknopf entsteht automatisch aus den Daten. Notion: Auswahlwert „Supermarkt“ in Kategorie ergänzt, Drive-Einträge ersetzt.
+Alternativen: „Shop“ behalten (verworfen: Nutzer wollte den Filter), eigene Farbgruppe (verworfen: zwei Orte rechtfertigen keine fünfte Gruppe).
+Folgen:       Weitere Supermärkte, Drogerien oder Konbini bitte bewusst einordnen: nur Supermärkte bekommen die Kategorie. Zeichen 買 (kaufen) ist eine Wahl von mir, bitte prüfen, ob es für die Familie lesbar ist. Die Reihenfolge innerhalb der Bezirksgruppe in der Drive-Datei folgt nach `--ersetze` nicht mehr exakt dem Generator (Sortierung nach Kategorie), der Inhalt ist identisch.
+
 ## 2026-12-05 · Ortsliste als Notion-Datenbank „Tokyo“ im Tokyo Trip HQ
 Kontext:      Der Nutzer will im Notion-HQ eine automatisch gepflegte Ortslisten-Datenbank „Tokyo“ im selben Format wie To-Do's und Einkaufen & Alltag, mit sachdienlichen Spalten und Tags.
 Entscheidung: Karte „Orte Tokyo“ in der Galerie „Tokyo HQ“ (Emoji, Cover `docs/hq/orte.png`), darin eingebettete Datenbank „Tokyo“ mit 204 Zeilen. Spalten: Name, Kategorie (Auswahl, 11 Werte), Bezirk (Auswahl, 17 Werte), Bewertung, besucht (Kontrollkästchen, nur in Notion), Hinweis (Auswahl für Warnungen), Beschreibung, Maps, Website, Tabelog, Nr (Schlüssel). Ansichten: Standard (sortiert nach Name), „Nach Kategorie“, „Nach Bezirk“, wie bei den Geschwister-Datenbanken. Pflegeregel in `CLAUDE.md`: jeder neue oder geänderte Ort kommt im selben Arbeitsgang nach Notion, Zeilen erzeugt `tools/notion_zeilen.py`, danach Prüfsumme.

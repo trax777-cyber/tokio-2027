@@ -137,7 +137,7 @@ Zwölf Kategorien teilen sich fünf Farbgruppen. **Die Farbe allein bedeutet nie
 |---|---|---|
 | Essen & Trinken | Zinnober | Essen 食 · Bar 酒 · Markt 市 |
 | Café, Museum, Hotel | Gold | Café 茶 · Museum 館 · Hotel 宿 |
-| Shops & Sehenswertes | Indigo | Shop 店 · Sehenswürdigkeit 景 |
+| Shops & Sehenswertes | Indigo | Shop 店 · Supermarkt 買 · Sehenswürdigkeit 景 |
 | Schreine, Tempel, Parks | Salbei | Schrein 社 · Tempel 寺 · Park 園 |
 | Sonstiges | Grau | Sonstiges 他 |
 
@@ -215,7 +215,7 @@ Ziele: Text 4,5 : 1, große Schrift und Bedienelemente 3 : 1 (WCAG 1.4.3 und 1.4
 
 **Karten-Punkte, Ist und Soll.** Ist: Radius 6,5 px (13 px Durchmesser), gemerkt 8, geöffnet 11, Trefferfläche genau so groß. Das war für den Daumen zu klein. **Umgesetzt:** Der Radius folgt dem Zoom (bis Zoom 11: 8 px, 12 bis 13: 10 px, ab 14: 12 px, also 24 px Durchmesser), gemerkte Orte +1,5, der geöffnete +4. Dazu kommen 10 px Trefferfläche rundherum (Canvas-Ansicht mit `tolerance`). Das ergibt mindestens 37 px, ab Zoom 14 mindestens 45 px. Im Überblick sind die Punkte absichtlich kleiner als 24 px, sonst verschwimmt ganz Tokio zu einem Fleck. Der Hinweis auf größeren Zoom reicht dort, weil die Trefferfläche den Wert erfüllt.
 
-**Kanji-Legende (Soll).** Nicht jede Person der Familie liest Kanji. Eine einzeilige Legende im Filterblatt („食 Essen · 茶 Café · 酒 Bar · 店 Shop · 市 Markt · 館 Museum · 社 Schrein · 寺 Tempel · 園 Park · 景 Sehenswürdigkeit · 宿 Hotel · 他 Sonstiges“) macht die Zeichen lernbar. Auf der Karte gibt es schon eine Legende.
+**Kanji-Legende (Soll).** Nicht jede Person der Familie liest Kanji. Eine einzeilige Legende im Filterblatt („食 Essen · 茶 Café · 酒 Bar · 店 Shop · 買 Supermarkt · 市 Markt · 館 Museum · 社 Schrein · 寺 Tempel · 園 Park · 景 Sehenswürdigkeit · 宿 Hotel · 他 Sonstiges“) macht die Zeichen lernbar. Auf der Karte gibt es schon eine Legende.
 
 ## 6. Layout und Raster
 

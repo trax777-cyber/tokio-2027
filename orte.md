@@ -1,6 +1,6 @@
 # Tokio 2027 – Orte
 
-Stand: 25.11.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027/
+Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027/
 
 > Automatisch aus der App erzeugt – Änderungen hier werden beim nächsten Update überschrieben.
 
@@ -8,7 +8,7 @@ Stand: 25.11.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 
 | Kategorie | Anzahl |
 |---|---:|
-| Shop | 50 |
+| Shop | 48 |
 | Café | 44 |
 | Sehenswürdigkeit | 42 |
 | Essen | 26 |
@@ -18,6 +18,7 @@ Stand: 25.11.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 | Schrein | 8 |
 | Hotel | 3 |
 | Bar | 3 |
+| Supermarkt | 2 |
 | Markt | 1 |
 
 ## Inhalt
@@ -300,15 +301,15 @@ Stand: 25.11.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Unicorn Gundam** · Sehenswürdigkeit · ★ 4,6 · Aomi, Koto City
   ACHTUNG, VERMUTLICH NICHT MEHR VORHANDEN: Laut Berichten vom Juni 2026 (u. a. Hypebeast) sollte die Statue am 31. August 2026 abgebaut werden („Abschied in Odaiba“). Zur Reise im Juli 2027 steht sie sehr wahrscheinlich nicht mehr dort. Eine Bestätigung des Abbaus oder einen Ersatz habe ich nicht gefunden, bitte bei DiverCity Tokyo Plaza prüfen. Früher: 19,7 m hohe weiße Statue des Unicorn Gundam am DiverCity Tokyo Plaza mit Verwandlung täglich um 11, 13, 15 und 17 Uhr sowie Musik und Licht am Abend.
   [Maps](https://maps.google.com/?cid=16300115339830217555) · [Website](https://www.unicorn-gundam-statue.jp/) · Japan, 〒135-0064 Tokyo, Koto City, Aomi, 1 Chome−1−10 ダイバーシティ東京プラザ内 2Fフェスティバル広場
-- **Ito-Yokado Kiba Store** · Shop · ★ 3,8 · Kiba, Koto City
-  Warenhaus mit Supermarkt (1-5-30 Kiba), etwa 5 Minuten ab Kiba (Tozai-Linie). Laut Google-Verzeichnis u. a. Starbucks (Erdgeschoss), Daiso und Kinokuniya (2. Stock) und 109 Cinemas Kiba (3. Stock); Daiso und Kinokuniya habe ich sonst nicht bestätigt gefunden. Zeiten laut Ito-Yokado-Flyer 10 bis 22 Uhr, 2. und 3. Stock 10 bis 21 Uhr, Änderungen möglich. Tel. +81 3-5606-5234.
-  [Maps](https://maps.google.com/?cid=2212705827384679118) · [Website](https://stores.itoyokado.co.jp) · 1 Chome-5-30 Kiba, Koto City, Tokyo 135-0042, Japan
 - **The Plant Society Tokyo Flagship** · Shop · ★ 4,1 · Hirano, Koto City
   Erste Filiale des Melbourner Pflanzenladens außerhalb Australiens, eröffnet am 10. Juli 2021 im 2. Stock des tokyobike Tokyo in Kiyosumi-Shirakawa; Zimmerpflanzen und Keramiktöpfe australischer Künstler. Zeiten laut Fashionsnap (2021) werktags 12 bis 19 Uhr, Samstag, Sonntag und Feiertage 10 bis 18 Uhr, mittwochs und donnerstags geschlossen: bitte prüfen.
   [Maps](https://maps.google.com/?cid=11660278740734395758) · [Website](https://www.theplantsociety.jp/) · 2 Chome-6-1 Hirano, Koto City, Tokyo 135-0023, Japan
 - **Tokyobike Tokyo** · Shop · ★ 4,1 · Miyoshi, Koto City
   Flagship-Store der Fahrradmarke tokyobike in Kiyosumi-Shirakawa (seit 2021, 4 Minuten ab der Station): im Erdgeschoss Fahrräder und der Kaffeestand Arise Coffee Roasters, im Obergeschoss der Pflanzenladen The Plant Society. Zeiten laut Time Out und Arab News werktags 12 bis 19 Uhr, am Wochenende und an Feiertagen 10 bis 18 Uhr.
   [Maps](https://maps.google.com/?cid=13789346794542849408) · [Website](https://tokyobike.com/) · 3 Chome-7-2 Miyoshi, Koto City, Tokyo 135-0022, Japan
+- **Ito-Yokado Kiba Store** · Supermarkt · ★ 3,8 · Kiba, Koto City
+  Warenhaus mit Supermarkt (1-5-30 Kiba), etwa 5 Minuten ab Kiba (Tozai-Linie). Laut Google-Verzeichnis u. a. Starbucks (Erdgeschoss), Daiso und Kinokuniya (2. Stock) und 109 Cinemas Kiba (3. Stock); Daiso und Kinokuniya habe ich sonst nicht bestätigt gefunden. Zeiten laut Ito-Yokado-Flyer 10 bis 22 Uhr, 2. und 3. Stock 10 bis 21 Uhr, Änderungen möglich. Tel. +81 3-5606-5234.
+  [Maps](https://maps.google.com/?cid=2212705827384679118) · [Website](https://stores.itoyokado.co.jp) · 1 Chome-5-30 Kiba, Koto City, Tokyo 135-0042, Japan
 - **Fukagawa Fudou-dō (Naritasan Tokyo branch temple)** · Tempel · ★ 4,4 · Tomioka, Koto City
   Buddhist place of worship famed for daily fire rituals involving sutra chanting & taiko drumming. Die Feuerzeremonie (Goma) dauert etwa 30 Minuten und findet laut Koto-Stadtführer täglich um 9, 11, 13, 15 und 17 Uhr statt; Lonely Planet nennt zusätzlich 19 Uhr an Festtagen (1., 15. und 28. des Monats). Eine andere Quelle nennt nur dreimal im Monat, vermutlich veraltet. Etwa 2 Minuten zu Fuß ab Monzen-nakacho, Ausgang 1. Zeiten vor Ort an der LED-Tafel prüfen.
   [Maps](https://maps.google.com/?cid=10668939928745944312) · [Website](https://www.fukagawafudou.gr.jp/) · 1 Chome-17-13 Tomioka, Koto City, Tokyo 135-0047, Japan
@@ -537,7 +538,7 @@ Stand: 25.11.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Tokyo Skytree** · Sehenswürdigkeit · ★ 4,4 · Oshiage, Sumida City
   World's tallest freestanding broadcasting tower with an observation deck boasting 360-degree views. Zwei Plattformen: Tembo Deck auf 350 m und Tembo Galleria auf 450 m. Laut Tokyo Solamachi Kasse 9 bis 21 Uhr, letzter Einlass 20 Uhr. Preise laut Quellen: Deck etwa 1.800 bis 2.300 Yen, Kombi etwa 2.700 bis 3.400 Yen, online im Voraus günstiger. Bitte Tickets vorab prüfen und buchen.
   [Maps](https://maps.google.com/?cid=9015449659807889194) · [Website](https://www.tokyo-skytree.jp/?utm_source=google&utm_medium=maps) · 1 Chome-1-2 Oshiage, Sumida City, Tokyo 131-0045, Japan
-- **Life Supermarket Central Square Oshiage Store** · Shop · ★ 4,1 · Oshiage, Sumida City
+- **Life Supermarket Central Square Oshiage Store** · Supermarkt · ★ 4,1 · Oshiage, Sumida City
   Supermarkt der Kette LIFE am Bahnhof Oshiage (1-10-3 Oshiage), kurzer Weg zum Skytree; laut einer Quelle nahe Ausgang B3. Laut Google-Beitrag mit den Hausmarken Smile Life und Life Premium. Öffnet laut Google um 9:30 Uhr, nach einer einzelnen Quelle bis Mitternacht. Steuerfreier Einkauf ließ sich nicht bestätigen. Tel. +81 3-3622-2320.
   [Maps](https://maps.google.com/?cid=5119626074302449685) · [Website](https://store.lifecorp.jp) · 1 Chome-10-3 Oshiage, Sumida City, Tokyo 131-0045, Japan
 
