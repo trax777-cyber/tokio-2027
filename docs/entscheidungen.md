@@ -4,7 +4,7 @@ Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`
 
 ## 2026-12-05 · Eigene Kategorie „Supermarkt“
 Kontext:      Life Supermarket (199) und Ito-Yokado Kiba (200) standen unter „Shop“. Für Alltagseinkäufe auf der Reise (Lebensmittel, Getränke) ist ein eigener Filter schneller als die Suche in 50 Shops.
-Entscheidung: Neue Kategorie „Supermarkt“ mit Zeichen 買, Gruppe „Shops & Sehenswertes“ (Indigo, Quadrat auf der Karte). Zwei Orte umgestellt, Filterknopf entsteht automatisch aus den Daten. Notion: Auswahlwert „Supermarkt“ in Kategorie ergänzt, Drive-Einträge ersetzt.
+Entscheidung: Neue Kategorie „Supermarkt“ mit Zeichen 買, Gruppe „Shops & Sehenswertes“ (Indigo, Quadrat auf der Karte). Zwei Orte umgestellt, Filterknopf entsteht automatisch aus den Daten. Notion: Auswahlwert „Supermarkt“ in Kategorie ergänzt, Drive-Einträge ersetzt (neue Datei-ID `1137bGSLUdXnzbwzw_wdFJ7jK8KGrF252`, alte `1Uy7MMv9…` im Papierkorb). Abgleich Drive und Notion danach identisch (Prüfsumme unverändert, Shop 48, Supermarkt 2).
 Alternativen: „Shop“ behalten (verworfen: Nutzer wollte den Filter), eigene Farbgruppe (verworfen: zwei Orte rechtfertigen keine fünfte Gruppe).
 Folgen:       Weitere Supermärkte, Drogerien oder Konbini bitte bewusst einordnen: nur Supermärkte bekommen die Kategorie. Zeichen 買 (kaufen) ist eine Wahl von mir, bitte prüfen, ob es für die Familie lesbar ist. Die Reihenfolge innerhalb der Bezirksgruppe in der Drive-Datei folgt nach `--ersetze` nicht mehr exakt dem Generator (Sortierung nach Kategorie), der Inhalt ist identisch.
 
