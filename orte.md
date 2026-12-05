@@ -38,8 +38,8 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - Ota (3)
 - Suginami (2)
 - Shinagawa (1)
-- Tokio – außerhalb der 23 Bezirke (9)
-- Außerhalb Tokios (26)
+- Tokio – außerhalb der 23 Bezirke (10)
+- Außerhalb Tokios (25)
 
 ## Shibuya (42)
 
@@ -559,10 +559,10 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Daily Chiko** · Café · ★ 4,2 · Nakano City
   Seit 1974 bestehender Softeis-Stand im Untergeschoss der Nakano Broadway, bekannt für die 20 cm hohe Waffel mit acht Eissorten übereinander. Im Untergeschoss der Nakano Broadway (5-52-15 Nakano), 5 Minuten ab Nordausgang Nakano. Die Sorten wechseln. Zeiten meist 10 bis 20 Uhr (einzelne Quellen: ab 12 Uhr). Preise aus älteren Berichten 280 bis 550 Yen, bitte aktuell prüfen. Tel. 03-3386-4461.
   [Maps](https://maps.google.com/?cid=11799026278440337779) · [Website](http://facebook.com/Dailychiko) · [Tabelog](https://tabelog.com/en/tokyo/A1319/A131902/13001083/) · Japan, 〒164-0001 Tokyo, Nakano City, Nakano, 5 Chome−52−15 地下1階
-- **FESN Laboratory** · Shop · ★ 4,7 · Chome-33-15, Nakano City
+- **FESN Laboratory** · Shop · ★ 4,7 · Nakano, Nakano City
   Laden von FESN (Far East Skate Network) in Nakano. FESN ist eine Skate-Videoproduktion, 1995 von Takahiro Morita gegründet; ihr erstes Video gilt als erstes Skatevideo aus Japan. Im Laden entstehen laut Quellen eigene Skateboards. Öffnungszeiten nicht gefunden.
   [Maps](https://maps.google.com/?cid=3310978079795037993) · [Website](https://fareastskatenetwork.com/fesn-laboratory/) · 3 Chome-33-15 Nakano, Nakano City, Tokyo 164-0001, Japan
-- **Nakano Broadway** · Shop · ★ 4,2 · Chome-52-15, Nakano City
+- **Nakano Broadway** · Shop · ★ 4,2 · Nakano, Nakano City
   Bustling shopping center featuring stores for anime & comics, plus boutiques, gift shops & eateries. Eröffnet 1966, Mischbau aus Läden und Wohnungen. Mandarake belegt den Großteil der Ladenetagen (2. bis 4. Stock); im Untergeschoss Lebensmittelmarkt, Wahrsager und Gebrauchtkleidung. Mandarake laut Quelle 12 bis 20 Uhr, einzelne Läden haben eigene Zeiten. Eintritt frei, am Wochenende nachmittags eng.
   [Maps](https://maps.google.com/?cid=16264325981541494974) · [Website](https://nakano-broadway.com/) · 5 Chome-52-15 Nakano, Nakano City, Tokyo 164-0001, Japan
 
@@ -593,7 +593,7 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
   Umgebaute Lagerhallen mit Galerien, Ateliers und Cafés im Küstenviertel Tennozu Isle, bekannt für Street Art. Etwa 200 m lange Straße mit umgebauten Lagerhäusern (früher Zolllager für Öl und Rohstoffe), heute Ateliers, Lokale und Galerien. Street Art und Wandbilder, u. a. vom Festival Pow! Wow! Japan und dem Tennoz Art Festival. Etwa 7 Minuten zu Fuß ab Tennozu Isle Station. Welche Bilder aktuell zu sehen sind, ändert sich.
   [Maps](https://maps.google.com/?cid=6132776486662989691) · [Website](https://www.e-tennoz.com/areaguidance/bldg_bond.html) · 2 Chome-1 Higashishinagawa, Shinagawa City, Tokyo 140-0002, Japan
 
-## Tokio – außerhalb der 23 Bezirke (9)
+## Tokio – außerhalb der 23 Bezirke (10)
 
 - **Ameya** · Café · ★ 4,0 · Chofu (Tokyo)
   Wagashi-Café nahe dem Jindaiji-Tempel in Chofu, bekannt für sein Soba-Brot mit Bohnenpastenfüllung. Laut Fodor's und LiveJapan eher Imbiss zum Mitnehmen als Café zum Sitzen. Soba-Brot ist ein gedämpftes Brötchen mit Buchweizen- und Reismehl, Füllung Bohnenpaste, Senfblätter, Rettich oder Keema-Curry, etwa 300 Yen. Öffnung 9 bis 17 Uhr, montags geschlossen (LiveJapan); eine andere Quelle nennt 10 bis 16 Uhr, bitte prüfen.
@@ -604,13 +604,16 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Craft soy milk factory (Taiwan Sabo Doujan Biyori)** · Café · ★ 3,9 · Kichijoji (Musashino)
   Taiwanisches Teehaus „豆漿日和“ (Doujan Biyori, unter Aufsicht von Erjixuan/Taiwan) mit gläserner Sojamilch-Manufaktur: täglich frisch gepresste Sojamilch, Douhua und Xian Dou Jiang; ab 8 Uhr geöffnet, ca. 7 Min. ab Bhf. Kichijoji. In Kichijoji per Suche nicht bestätigt. Ähnlich heißt „Tokyo Doujiang Life“ (Tokyo Doujiang Seikatsu) in Nishigotanda (Shinagawa): Montag bis Freitag 8 bis 15 Uhr, Samstag und Sonntag 9 bis 15 Uhr, Nummernkarten ab 8 Uhr; ob es dasselbe Lokal oder dieselbe Kette ist, bleibt offen. Bitte Standort und Zeiten prüfen.
   [Maps](https://maps.google.com/?cid=840462544848553220) · Japan, 〒180-0004 Tokyo, Musashino, Kichijoji Honcho, 2 Chome−15−4 ミュプレ吉祥寺 1階
+- **Edo-Tokyo Open Air Architectural Museum** · Museum · ★ 4,5 · Koganei (Tokyo)
+  Open-air museum with a collection of Japanese structures from many periods of history, plus a cafe. Im Koganei-Park, mehr als 30 historische Gebäude von der Edo-Zeit bis ins frühe 20. Jahrhundert (u. a. Kaufmannshäuser, Badehaus). April bis September 9:30 bis 17:30, Oktober bis März 9:30 bis 16:30, Einlass bis 30 Minuten vor Schluss. Montags geschlossen (bei Feiertag am Folgetag), 28. Dezember bis 4. Januar zu. Eintritt etwa 400 Yen.
+  [Maps](https://maps.google.com/?cid=2629868023087343463) · [Website](https://www.tatemonoen.jp/) · Japan, 〒184-0005 Tokyo, Koganei, Sakuracho, 3 Chome−7−1 内 都立小金井公園
 - **Jindai Botanical Gardens** · Park · ★ 4,3 · Chofu (Tokyo)
   Tokyo's main botanical garden, featuring a famous rose garden & a big greenhouse for exotic plants. Montags geschlossen (bei Feiertag am Folgetag), 29. Dezember bis 1. Januar zu. 9:30 bis 17 Uhr, letzter Einlass 16:00 oder 16:30. Eintritt laut einer Quelle 500 Yen (ab 65: 250, Kinder 200), der Rosengarten ist inbegriffen. Rosenblüte im Frühling und Herbst.
   [Maps](https://maps.google.com/?cid=9763061280357406539) · [Website](https://www.tokyo-park.or.jp/jindai/) · 5 Chome-31-10 Jindaiji Motomachi, Chofu, Tokyo 182-0017, Japan
 - **Musashi Mitake Shrine** · Schrein · ★ 4,4 · Ome (Tokyo)
   Historic red Shinto shrine at over 3,000 ft. elevation, accessed by a cable car. Anreise: JR bis Mitake, Bus (Mi-10 oder Mi-11, ca. 10 Minuten, 340 Yen) bis Cable-shita, Seilbahn ca. 6 Minuten, danach 20 bis 30 Minuten zu Fuß zum Schrein auf 929 m. JR Pass gilt nicht für Bus und Seilbahn. Seilbahn laut einer Quelle seit 1. Oktober 2026 700 Yen einfach (1.400 hin und zurück), ältere Seiten nennen 590 Yen, und etwa 7:30 bis 18:30 Uhr: bitte beim Betreiber prüfen. Zeitbedarf 2 bis 4 Stunden.
   [Maps](https://maps.google.com/?cid=15268091244499140318) · [Website](https://www.musashimitakejinja.jp/) · 176 Mitakesan, Ome, Tokyo 198-0175, Japan
-- **PokéPark Kanto** · Sehenswürdigkeit · ★ 3,9 · Andere (Tokyo)
+- **PokéPark Kanto** · Sehenswürdigkeit · ★ 3,9 · Inagi (Tokyo)
   Seit 5. Februar 2026 offen, laut Quellen Pokémons erste dauerhafte Außenanlage, innerhalb des Yomiuriland. Pokémon Forest ist ein 500 m langer Waldpfad mit begehbaren Pokémon, Kayatsuri Town hat Shops und Attraktionen wie Pikapika Paradise. Tickets enthalten den Eintritt zum Yomiuriland. Quellen widersprechen sich bei Namen und Preisen: Trainer's Pass mit einem Zeitfenster für den Pokémon Forest ab etwa 7.900 Yen (Erwachsene), Town Pass nur für Kayatsuri Town ab etwa 4.700 Yen. Verkauf im Voraus, bitte die offizielle Ticketseite prüfen.
   [Maps](https://maps.google.com/?cid=4235836213269059740) · [Website](https://www.pokepark-kanto.co.jp/) · よみうりランド遊園, 1-4015-1 Yanokuchi, Tama Ward, Inagi, Tokyo 206-0812, Japan
 - **Rock Garden** · Sehenswürdigkeit · ★ 4,6 · Ome (Tokyo)
@@ -623,14 +626,11 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
   Buddhist temple, founded 733 & rebuilt 1919, with a 17th-century gate & annual soba noodle festival. Gegründet 733 laut Quellen, nach dem Senso-ji der älteste Tempel Tokios. Der bronzene Shaka Nyorai („Hakuho-Buddha“) ist Nationalschatz (laut Quellen seit 2017); Eintritt zur Shaka-Halle laut einer Quelle 300 Yen. Laut offizieller Seite ab 9 Uhr, bis 18 Uhr (21. März bis 22. September) bzw. 17 Uhr. An der Zufahrt mehr als 20 Soba-Lokale.
   [Maps](https://maps.google.com/?cid=8224161598012187145) · [Website](http://www.jindaiji.or.jp/) · Japan, 〒182-0017 Tokyo, Chofu, Jindaiji Motomachi, 5 Chome−１５−1
 
-## Außerhalb Tokios (26)
+## Außerhalb Tokios (25)
 
 - **FermenCo.** · Essen · ★ 4,7 · Andere (Shizuoka)
   Sauerteig-Pizza und Naturwein direkt am Strand von Shimoda auf der Izu-Halbinsel, 2025 unter Tokios Tabelog-100-Pizza-Adressen gelistet. Laut Quellen direkt am Irita-Strand von Shimoda (siehe Irita Beach), mit großem Ofen aus Neapel; das Lokal war früher in Tokio. Die Tabelog-100-Pizza-Auswahl 2025 stützt sich nur auf eine Zweitquelle (En Primeur Club), auf Tabelog selbst habe ich sie nicht gefunden. Zeiten laut Restaurant Guru Mittwoch bis Samstag 11 bis 15 und 17 bis 20:30 Uhr, bitte prüfen.
   [Maps](https://maps.google.com/?cid=1198027064164583622) · [Website](https://www.instagram.com/fermenco.pizza/) · [Tabelog](https://tabelog.com/en/shizuoka/A2205/A220503/22039192/) · 348-37 Kisami, Shimoda, Shizuoka 415-0028, Japan
-- **Edo-Tokyo Open Air Architectural Museum** · Museum · ★ 4,5 · Andere (Chome−− 内 都立小金井公園)
-  Open-air museum with a collection of Japanese structures from many periods of history, plus a cafe. Im Koganei-Park, mehr als 30 historische Gebäude von der Edo-Zeit bis ins frühe 20. Jahrhundert (u. a. Kaufmannshäuser, Badehaus). April bis September 9:30 bis 17:30, Oktober bis März 9:30 bis 16:30, Einlass bis 30 Minuten vor Schluss. Montags geschlossen (bei Feiertag am Folgetag), 28. Dezember bis 4. Januar zu. Eintritt etwa 400 Yen.
-  [Maps](https://maps.google.com/?cid=2629868023087343463) · [Website](https://www.tatemonoen.jp/) · Japan, 〒184-0005 Tokyo, Koganei, Sakuracho, 3 Chome−7−1 内 都立小金井公園
 - **Kadokawa Musashino Museum (角川武蔵野ミュージアム)** · Museum · ★ 4,2 · Andere (Tokorozawa, Saitama)
   Kulturkomplex in Tokorozawa Sakura Town, bekannt für das riesige Bookshelf Theater (Bibliothek) und Anime-Ausstellungen. Öffnet laut Google um 10 Uhr. Liegt in der Präfektur Saitama, also außerhalb von Tokio: Anreise und Zeit einplanen. Dienstags geschlossen (bei Feiertag geöffnet), Zeiten laut einer Quelle 10 bis 18 Uhr, letzter Einlass 17:30; eine andere nennt freitags und samstags bis 21 Uhr (unbestätigt). Das Standardticket erlaubt bis zu 3 Stunden im 4. und 5. Stock inklusive Bookshelf Theater, der 1-Day-Passport auch den 1. Stock. Tickets online, Preise je nach Ticket (eine Quelle nennt 600 bis 5.550 Yen, vermutlich veraltet).
   [Maps](https://maps.google.com/?cid=14792333067707422694) · [Website](https://kadcul.com/) · 3 Chome-31-3 Higashitokorozawawada, Tokorozawa, Saitama 359-0023, Japan (Tokorozawa Sakura Town)
@@ -694,7 +694,7 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Tashirojima** · Sehenswürdigkeit · ★ 4,5 · Andere (Miyagi)
   Small island known for its large population of wild cats, offering cat-shaped cabins & a cat shrine. Fähre ab Ishinomaki (Ajishima Line, Chuo Pier), 40 bis 60 Minuten, einfach etwa 1.230 bis 1.250 Yen. Manche Boote halten an beiden Häfen (Odomari, Nitoda). Der Katzenschrein liegt oberhalb des Hafens. Die Zahl der Katzen nennen Quellen unterschiedlich (über 100 bis über 600). Wenige Verbindungen, letzte Rückfahrt früh: Fahrplan vorab prüfen. Die Katzenhütten sind laut einer Quelle bei „Manga Island“ buchbar, andere Quellen erwähnen sie nicht.
   [Maps](https://maps.google.com/?cid=15674200341019494770) · Tashirohama, Ishinomaki, Miyagi 986-0023, Japan
-- **Kintame** · Shop · ★ 4,3 · Andere (Botanbokocho)
+- **Kintame** · Shop · ★ 4,3 · Andere (Kyoto)
   Auch Chikatame (近為) geschrieben. Seit 1879 bestehendes Traditionshaus für Tsukemono (japanische Pickles) in Kamigyo, Kyoto (576 Botanbokocho, Senbon-dori). Bekannt für den Bubuzuke-Lunch: über ein Dutzend Pickles mit gegrilltem Fisch, Misosuppe und Reis, laut Bericht mit kostenlosem Reis-Nachschlag, dazu Nara-zuke und Nuka-zuke. Lunch 11 bis 15 Uhr (letzte Bestellung 14 Uhr), Verkauf 9:30 bis 17:30 Uhr, täglich (Leaf Kyoto); eine ältere Quelle nennt kürzere Zeiten. Tel. 075-461-4072, ob man reservieren muss, fand ich nicht. Lokale mit gutem Bubuzuke schließen oft direkt nach dem Mittag.
   [Maps](https://maps.google.com/?cid=8323421541355828408) · [Website](http://www.kintame.co.jp/) · Japan, 〒602-8475 Kyoto, Kamigyo Ward, Botanbokocho, 576
 - **Kinkaku-ji** · Tempel · ★ 4,6 · Andere (Kyoto)

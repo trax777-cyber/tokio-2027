@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Bezirk und Stadtteil geprüft, fünf Fehler berichtigt
+Kontext:      Der Nutzer meldete falsche Bezirksangaben in Notion, Beispiel Edo-Tokyo Open Air Architectural Museum (Notion: „Außerhalb Tokios“). Ursache: In `quelle/orte.json` stand beim Museum `region` „Andere Region“ (Tagesausflug) und ein kaputter Stadtteil aus der Google-Adresse; `tools/notion_zeilen.py` leitet „Außerhalb Tokios“ aus `region` ab. Das Museum liegt in Koganei (Präfektur Tokio, nicht in den 23 Bezirken).
+Entscheidung: Alle 204 Orte gegen die Adresse geprüft (Bezirk gegen Bezirksname in der Adresse, Region gegen Präfektur, Stadtteil auf Sonderzeichen). Berichtigt: 035 Museum (`region` Tokio, Stadtteil „Koganei (Tokyo)“, Notion-Bezirk „Tokio außerhalb der 23 Bezirke“), 038 FESN Laboratory und 097 Nakano Broadway (Stadtteil „Nakano, Nakano City“ statt „Chome-…“), 077 Kintame (Stadtteil „Andere (Kyoto)“ statt „Botanbokocho“), 114 PokéPark Kanto (Stadtteil „Inagi (Tokyo)“ statt „Andere (Tokyo)“). Bezirke der übrigen Orte stimmen mit der Adresse überein. Nicht geprüft werden konnten 027 Cat Street, 140 Takeshita Street (keine Adresse, Shibuya aus dem Stadtteil) und 100 Nikko (keine Adresse).
+Alternativen: Nur Notion-Zeile ändern (verworfen: App und Datenbank blieben falsch, der nächste Notion-Lauf hätte den Fehler wieder erzeugt).
+Folgen:       Region „Tokio“ gilt jetzt für 179 Orte, „Tagesausflüge“ für 25 (Tagesausflug-Filter und Zähler „außerhalb Tokios“ in der App sinken um 1). Drive-Datei enthält weder Stadtteil noch Region und war bereits identisch, keine Ersetzung nötig. Die Prüfung der Bezirke beruht auf Textabgleich der Adressen, nicht auf Koordinaten; wer es genauer will, kann die Koordinaten gegen Bezirksgrenzen prüfen.
+
 ## 2026-12-05 · Eigene Kategorie „Supermarkt“
 Kontext:      Life Supermarket (199) und Ito-Yokado Kiba (200) standen unter „Shop“. Für Alltagseinkäufe auf der Reise (Lebensmittel, Getränke) ist ein eigener Filter schneller als die Suche in 50 Shops.
 Entscheidung: Neue Kategorie „Supermarkt“ mit Zeichen 買, Gruppe „Shops & Sehenswertes“ (Indigo, Quadrat auf der Karte). Zwei Orte umgestellt, Filterknopf entsteht automatisch aus den Daten. Notion: Auswahlwert „Supermarkt“ in Kategorie ergänzt, Drive-Einträge ersetzt (neue Datei-ID `1137bGSLUdXnzbwzw_wdFJ7jK8KGrF252`, alte `1Uy7MMv9…` im Papierkorb). Abgleich Drive und Notion danach identisch (Prüfsumme unverändert, Shop 48, Supermarkt 2).
