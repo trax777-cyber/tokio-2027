@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-05 · Jeder neue Ort wird sofort ins Repository gepusht
+Kontext:      Der Nutzer liest die App am Handy über GitHub Pages und will neue Orte sofort sehen.
+Entscheidung: Nach jedem hinzugefügten Ort (jedem Maps-Link) sofort bauen, testen, committen und auf `main` pushen, nicht sammeln. Datenbank und gebaute Dateien liegen im selben Commit. Danach die Drive-Ergänzung. Regel steht in `CLAUDE.md`.
+Alternativen: Mehrere Orte bündeln (verworfen: Ort erscheint am Handy erst später).
+Folgen:       Mehr kleine Commits. Die Veröffentlichung auf Pages läuft automatisch und braucht erfahrungsgemäß etwas Zeit, ihr Stand ist von der Prüfumgebung aus nicht abrufbar; am Handy hilft bei altem Stand ein Neuladen (Service Worker, `version.json`).
+
 ## 2026-12-05 · Drive-Kompaktfassung: nur neue Orte ergänzen
 Kontext:      Der Nutzer will die Drive-Datei nicht mehr komplett neu erzeugen lassen, sondern nur um neue Orte ergänzen, der Rest soll unberührt bleiben. Maps-Links, die er im Chat einfügt, sollen in die App und in diese Datei.
 Entscheidung: Neues Werkzeug `tools/kompakt_ergaenzen.py` fügt Einträge im Format des Generators in die passende Bezirksgruppe ein (Sortierung nach Kategorie und Name), erhöht den Gruppenzähler und aktualisiert Datum und Gesamtzahl in der Kopfzeile, überspringt vorhandene Orte (gleiche Maps-ID). Ablauf: Drive-Datei holen, ergänzen, neue Datei anlegen, alte in den Papierkorb. Ersetzt die frühere Regel „nur auf Zuruf ersetzen“ für diesen Fall. Der Test mit entfernten und wieder ergänzten Einträgen gibt bis auf die Zähler dieselbe Datei wie der Generator.

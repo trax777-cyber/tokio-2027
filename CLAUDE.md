@@ -7,7 +7,7 @@
   1. Eintrag an `quelle/orte.json` anhängen (gleiche Felder, `id` = fortlaufende Nummer + Slug).
      Bei Essen und Cafés optional `tabelog` (englische Tabelog-Seite, per Websuche gefunden und gegen die Adresse geprüft). Nichts raten, im Zweifel leer lassen.
   2. `python3 quelle/build.py` und `python3 tools/orte_md.py` ausführen.
-  3. Commit und Push auf `main`. GitHub Pages veröffentlicht automatisch. Die GitHub Action `orte-md.yml` hält `orte.md` aktuell.
+  3. Commit und Push auf `main`, und zwar nach jedem hinzugefügten Ort sofort (nicht sammeln), damit der Ort am Handy gleich lesbar ist. Die Datenbank (`quelle/orte.json`) und alle gebauten Dateien (`index.html`, `sw.js`, `Tokio-2027-offline.html`, `version.json`, `orte.md`) gehören in denselben Commit. GitHub Pages veröffentlicht automatisch (der Stand ist von hier aus nicht prüfbar, Pages ist gesperrt). Die GitHub Action `orte-md.yml` hält `orte.md` aktuell.
 - Google Drive (Ordner „Tokyo“, ID `1EQibKV8NZg-K7Gs_1C3iePJjIRc6Kr9e`): die Datei „Tokio 2027 – Orte.md“ ist die kompakte Fassung.
   Sie wird mit `python3 tools/orte_md.py --kompakt <pfad>` erzeugt. Die Drive-Anbindung kann Dateien nicht überschreiben:
   alte Datei in den Papierkorb, neue mit gleichem Titel anlegen (`disableConversionToGoogleType: true`).
