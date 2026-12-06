@@ -3530,5 +3530,22 @@
   "lng": "139.7879645",
   "bezirk": "Taito",
   "id": "203-kappabashi-dougu-street"
+ },
+ {
+   "name": "The Blind Donkey",
+   "kategorie": "Essen",
+   "google_typ": "Organic restaurant",
+   "stadtteil": "Miyoshi, Koto City",
+   "region": "Tokio",
+   "adresse": "リトルトーキョー 2F, 1 Chome-7-14 Miyoshi, Koto City, Tokyo 135-0022, Japan",
+   "beschreibung": "Farm-to-table-Restaurant und Dining Bar im 2. Stock von Little Tokyo, rund 300 m von Kiyosumi-Shirakawa (laut TableCheck). Küche laut Verzeichnissen französisch und italienisch beeinflusst; Abendessen etwa 12.500 Yen pro Person (TableCheck, Angabe kann veraltet sein). Zeiten laut Time Out und Savor Japan Dienstag bis Samstag 17 bis 22:30 Uhr (letzte Bestellung 21 Uhr), Sonntag und Montag Ruhetag, an Feiertagen evtl. geöffnet; Google zeigt Mittwoch ab 17 Uhr. Reservierung über TableCheck. Ob es vegetarische Gerichte gibt, ließ sich nicht bestätigen, bitte vorab anfragen. Das Lokal war früher in Kanda; die Tabelog-Seite gehört laut Fund zur alten Adresse, deshalb kein Tabelog-Link. Telefon laut TableCheck +81 90-2568-2806, bitte prüfen.",
+   "rating": 4.4,
+   "ratingsTotal": "",
+   "website": "https://theblinddonkey.jp",
+   "googleUrl": "https://www.google.com/maps/place/The+Blind+Donkey/data=!4m2!3m1!1s0x60188c03d7fdc0eb:0x82d45d092af0aac8",
+   "lat": "35.6801012",
+   "lng": "139.7996208",
+   "bezirk": "Koto",
+   "id": "204-the-blind-donkey"
  }
 ]

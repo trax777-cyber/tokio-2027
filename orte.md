@@ -1,6 +1,6 @@
 # Tokio 2027 – Orte
 
-Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027/
+Stand: 06.12.2026 · 205 Orte · App: https://trax777-cyber.github.io/tokio-2027/
 
 > Automatisch aus der App erzeugt – Änderungen hier werden beim nächsten Update überschrieben.
 
@@ -11,7 +11,7 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 | Shop | 48 |
 | Café | 44 |
 | Sehenswürdigkeit | 42 |
-| Essen | 26 |
+| Essen | 27 |
 | Park | 10 |
 | Tempel | 9 |
 | Museum | 8 |
@@ -25,7 +25,7 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 
 - Shibuya (42)
 - Taito (26)
-- Koto (20)
+- Koto (21)
 - Chuo (18)
 - Minato (14)
 - Shinjuku (10)
@@ -251,7 +251,7 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
   Completed in 645, this temple, Tokyo's oldest, was built to honor Kannon, the goddess of mercy. Gründung laut Überlieferung 645 nach dem Fund einer Kannon-Statue im Sumida (andere Quellen nennen 628). Haupthalle etwa 6 bis 17 Uhr (Oktober bis März ab 6:30), Gelände rund um die Uhr offen. Nakamise-Straße etwa 200 m lang, die Läden schließen meist kurz nach der Haupthalle. Omikuji etwa 100 Yen.
   [Maps](https://maps.google.com/?cid=7785923974874169613) · [Website](https://www.senso-ji.jp/) · 2 Chome-3-1 Asakusa, Taito City, Tokyo 111-0032, Japan
 
-## Koto (20)
+## Koto (21)
 
 - **485 TOKINI CASTELLA / 485 TOKINI CREPE** · Café · ★ 4,7 · Tokiwa, Koto City
   Gemütliches Café nahe Kiyosumi-Shirakawa, bekannt für japanischen Castella-Kuchen und weitere Torten. Per Websuche nicht bestätigt (keine Treffer zu diesem Café), bitte prüfen.
@@ -292,6 +292,9 @@ Stand: 05.12.2026 · 204 Orte · App: https://trax777-cyber.github.io/tokio-2027
 - **Ryu Sushi** · Essen · ★ 4,1 · Toyosu, Koto City
   Edo-Mae-Sushi im Toyosu-Markt (Management Facilities Building, 3. Stock), laut Time Out seit über 50 Jahren, bis 2018 im Äußeren Markt Tsukiji. 12 Plätze am Tresen, ohne Reservierung. Laut Quellen 6:30 bis 14 Uhr, sonntags, an Feiertagen und an Markt-Ruhetagen geschlossen, mittwochs unregelmäßig. Preise ab etwa 4.000 Yen (einfache Auswahl) bis 5.500 Yen (Omakase). Marktkalender vorher prüfen.
   [Maps](https://maps.google.com/?cid=7098413625217631431) · [Tabelog](https://tabelog.com/en/tokyo/A1313/A131307/13227363/) · Japan, 〒135-0061 Tokyo, Koto City, Toyosu, 6 Chome−6−1 ７街区／管理施設 棟３階
+- **The Blind Donkey** · Essen · ★ 4,4 · Miyoshi, Koto City
+  Farm-to-table-Restaurant und Dining Bar im 2. Stock von Little Tokyo, rund 300 m von Kiyosumi-Shirakawa (laut TableCheck). Küche laut Verzeichnissen französisch und italienisch beeinflusst; Abendessen etwa 12.500 Yen pro Person (TableCheck, Angabe kann veraltet sein). Zeiten laut Time Out und Savor Japan Dienstag bis Samstag 17 bis 22:30 Uhr (letzte Bestellung 21 Uhr), Sonntag und Montag Ruhetag, an Feiertagen evtl. geöffnet; Google zeigt Mittwoch ab 17 Uhr. Reservierung über TableCheck. Ob es vegetarische Gerichte gibt, ließ sich nicht bestätigen, bitte vorab anfragen. Das Lokal war früher in Kanda; die Tabelog-Seite gehört laut Fund zur alten Adresse, deshalb kein Tabelog-Link. Telefon laut TableCheck +81 90-2568-2806, bitte prüfen.
+  [Maps](https://maps.google.com/?cid=9427262213949795016) · [Website](https://theblinddonkey.jp) · リトルトーキョー 2F, 1 Chome-7-14 Miyoshi, Koto City, Tokyo 135-0022, Japan
 - **LYURO Tokyo Kiyosumi by THE SHARE HOTEL** · Hotel · ★ 4,4 · Kiyosumi, Koto City
   HOTEL Bezirk Koto. Am Sumida in einem umgebauten Bürogebäude, Konzept „Fließen“. Schlafsaalbetten und Privatzimmer, Restaurant, Bar und große Terrasse zum Fluss, teils Blick auf den Skytree. Schlafsaal laut LiveJapan ab ca. 3.600 Yen pro Bett, Privatzimmer ab ca. 15.000 Yen (bitte prüfen).
   [Maps](https://maps.google.com/?cid=14572128234047431754) · [Website](https://www.thesharehotels.com/lyuro/?utm_source=google&utm_medium=map) · Japan, 〒135-0024 Tokyo, Koto City, Kiyosumi, 1 Chome−1−7 清澄リバーサイドビル
