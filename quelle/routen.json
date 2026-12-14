@@ -1,0 +1,669 @@
+[
+ {
+  "id": "R1",
+  "name": "Kiyosumi, Fukagawa, Kiba",
+  "info": "zu Fuß ab Hotel · ca. 3 bis 4 km · Ankunftstag",
+  "extra": "Abends optional: Bashō-Inari-Schrein am Fluss (DK S. 26 bis 27).",
+  "stops": [
+   {
+    "id": "080-lyuro-tokyo-kiyosumi-by-the-share-hotel"
+   },
+   {
+    "id": "175-tallskogen"
+   },
+   {
+    "n": "Kiyosumi-Garten",
+    "lat": 35.681,
+    "lng": 139.7975,
+    "q": "Maze 29.2, DK S. 56 bis 57"
+   },
+   {
+    "id": "044-fukagawa-edo-museum"
+   },
+   {
+    "id": "015-blue-bottle-coffee-kiyosumi-shirakawa-flagship-cafe"
+   },
+   {
+    "id": "029-ciest"
+   },
+   {
+    "id": "146-the-plant-society-tokyo-flagship"
+   },
+   {
+    "id": "154-tokyobike-tokyo"
+   },
+   {
+    "id": "081-le-bois-kiyosumi-shirakawa-cafe-miscellaneous-goods-formerly-the-little-things"
+   },
+   {
+    "n": "Museum of Contemporary Art Tokyo (MOT), Kiba-Park",
+    "lat": 35.6803,
+    "lng": 139.8083,
+    "q": "DK S. 114 bis 119"
+   },
+   {
+    "id": "019-boulangerie-s.igarashi"
+   },
+   {
+    "id": "043-fukagawa-fudou-d-naritasan-tokyo-branch-temple"
+   }
+  ]
+ },
+ {
+  "id": "R2",
+  "name": "Kiyosu-Brücke, Ningyōchō, Nihonbashi",
+  "info": "zu Fuß oder 1 Station Hanzōmon · ca. 4 km · Di bis Sa",
+  "extra": "Ohne Kartenpunkt: Bakery Tanne (Maze K29), Hamacho-takatora (Moon W6-14), Ninben, Kiya, Tsuruya Yoshinobu in Coredo (Maze 28.7).",
+  "stops": [
+   {
+    "id": "080-lyuro-tokyo-kiyosumi-by-the-share-hotel"
+   },
+   {
+    "n": "Kiyosu-Brücke",
+    "lat": 35.682,
+    "lng": 139.7902,
+    "q": "DK S. 26 bis 27, Maze 29.4"
+   },
+   {
+    "id": "133-single-o-hamacho"
+   },
+   {
+    "n": "Suitengū-Schrein",
+    "lat": 35.6836,
+    "lng": 139.7852,
+    "q": "Maze 29.5"
+   },
+   {
+    "n": "Amazake Yokochō (Morinoen, Itakuraya)",
+    "lat": 35.6858,
+    "lng": 139.7832,
+    "q": "Maze 29.6"
+   },
+   {
+    "id": "059-hatsune-japanese-sweets"
+   },
+   {
+    "n": "Ozu Washi, Papier schöpfen",
+    "lat": 35.6851,
+    "lng": 139.7766,
+    "q": "Moon W6-10, Maze 28.9"
+   },
+   {
+    "id": "026-coredo-muromachi-1"
+   },
+   {
+    "id": "073-kayanoya-coredo-muromachi-store"
+   },
+   {
+    "n": "Mitsukoshi Nihonbashi, Depachika",
+    "lat": 35.6853,
+    "lng": 139.7732,
+    "q": "Maze 28.4"
+   },
+   {
+    "id": "115-pok-mon-center-tokyo-dx"
+   },
+   {
+    "id": "189-pokemon-cafe-tokyo"
+   },
+   {
+    "id": "149-tokyo-character-street"
+   },
+   {
+    "id": "064-intermediatheque"
+   }
+  ]
+ },
+ {
+  "id": "R3",
+  "name": "Ryōgoku und Sumida-Ufer bis Kuramae",
+  "info": "2 Stationen Ōedo · ca. 5 km · Di bis Fr",
+  "extra": "Ohne Kartenpunkt: R Cafe 192 (vegan, Moon W6-20), Kuramae-Läden laut LP (Nakamura Tea, SyuRo, Leaves Coffee, Dandelion Chocolate).",
+  "stops": [
+   {
+    "n": "Edo-Tokyo Museum",
+    "lat": 35.6967,
+    "lng": 139.7958,
+    "q": "Maze 27.2, Moon W6"
+   },
+   {
+    "n": "Kokugikan mit Sumō-Museum",
+    "lat": 35.697,
+    "lng": 139.7934,
+    "q": "Maze 27.5"
+   },
+   {
+    "n": "Kyū-Yasuda-Garten",
+    "lat": 35.6985,
+    "lng": 139.7943,
+    "q": "Maze 27.4"
+   },
+   {
+    "n": "Sumida Hokusai Museum",
+    "lat": 35.6975,
+    "lng": 139.8004,
+    "q": "Maze 27.3, LP"
+   },
+   {
+    "n": "Kuramae-Brücke",
+    "lat": 35.7012,
+    "lng": 139.7937,
+    "q": "Route"
+   },
+   {
+    "id": "152-tokyo-riverside-distillery-by-ethical-spirits-craft-gin"
+   },
+   {
+    "id": "087-mclean-kiosk-beer-bar-soda-fountain"
+   },
+   {
+    "id": "088-mclean-old-fashioned-diner"
+   },
+   {
+    "id": "171-kakimori"
+   },
+   {
+    "id": "003-arc"
+   }
+  ]
+ },
+ {
+  "id": "R4",
+  "name": "Kappabashi, Asakusa, Skytree",
+  "info": "Ōedo bis Kuramae oder Asakusa · ca. 4 km · Mo bis Sa",
+  "extra": "Bon ist Shōjin Ryōri, reservieren. Vegetarisch laut Pocket außerdem Sasaya Café, Vegan Café PQ's, Marugoto Vegan Dining. Wasserbus ab Asakusa nach Hamarikyū (R6).",
+  "stops": [
+   {
+    "id": "203-kappabashi-dougu-street"
+   },
+   {
+    "id": "202-musashi-japan-kappabashi"
+   },
+   {
+    "id": "071-kama-asa"
+   },
+   {
+    "n": "Ganso Shokuhin Sample-ya",
+    "lat": 35.7135,
+    "lng": 139.7887,
+    "q": "Moon B, LP"
+   },
+   {
+    "n": "Trommelmuseum (Taikokan)",
+    "lat": 35.7123,
+    "lng": 139.7915,
+    "q": "Maze 25.6, DK"
+   },
+   {
+    "id": "063-senso-ji-hozomon-gate"
+   },
+   {
+    "id": "010-sens-ji"
+   },
+   {
+    "id": "121-sawawa-matcha-sweets-shop-asakusa"
+   },
+   {
+    "id": "057-asakusa-hanayashiki"
+   },
+   {
+    "id": "016-bon"
+   },
+   {
+    "n": "Azuma-Brücke",
+    "lat": 35.7104,
+    "lng": 139.7983,
+    "q": "Route"
+   },
+   {
+    "id": "153-tokyo-skytree"
+   },
+   {
+    "id": "136-sumida-aquarium"
+   }
+  ]
+ },
+ {
+  "id": "R5",
+  "name": "Yanaka, Nezu, Ueno",
+  "info": "Ōedo bis Ueno-okachimachi, Start Nishi-Nippori · ca. 6 km · nicht Mo",
+  "extra": "Ohne Kartenpunkt: CIBI in Sendagi (vegetarisch, Moon W2-18), Kanekichien Tee (Moon W2-14), Nekoemon Maneki-neko bemalen (Moon W2-7).",
+  "stops": [
+   {
+    "n": "Bahnhof Nishi-Nippori",
+    "lat": 35.732,
+    "lng": 139.7668,
+    "q": "Moon W2"
+   },
+   {
+    "id": "147-things.yanaka"
+   },
+   {
+    "id": "163-yanaka-ginza"
+   },
+   {
+    "id": "164-yanaka-shippoya"
+   },
+   {
+    "id": "062-himitsud"
+   },
+   {
+    "n": "Asakura-Museum",
+    "lat": 35.7279,
+    "lng": 139.768,
+    "q": "Moon W2, Maze K8"
+   },
+   {
+    "id": "041-yanaka-cemetery"
+   },
+   {
+    "n": "Nezu-Schrein",
+    "lat": 35.72,
+    "lng": 139.7606,
+    "q": "Moon W2, Maze K8"
+   },
+   {
+    "n": "Ueno-Zoo",
+    "lat": 35.7163,
+    "lng": 139.7714,
+    "q": "Moon W2-26, Maze K7"
+   },
+   {
+    "n": "Shinobazu-Teich, Lotus und Sommerfest",
+    "lat": 35.7115,
+    "lng": 139.77,
+    "q": "Maze 7.1, DK S. 74 bis 75"
+   },
+   {
+    "id": "132-shitamachi-museum"
+   },
+   {
+    "id": "007-ameyoko-market"
+   },
+   {
+    "id": "000-2k540-aki-oka-artisan"
+   }
+  ]
+ },
+ {
+  "id": "R6",
+  "name": "Tsukiji, Hamarikyū, Boot, Ginza",
+  "info": "Ōedo bis Tsukijishijō · ca. 3 km plus Boot · nicht Mi und So",
+  "extra": "Alternativ nach Hamarikyū Ginza als Kühlpause: Mitsukoshi Ginza, ART AQUARIUM, Glitch Coffee, Godzilla Statue, Hakuhinkan (Maze 3.7). Messer, Tee, Geschirr: Masamoto, Jugetsudō, Urikiri-ya (Maze 30.4 bis 30.7).",
+  "stops": [
+   {
+    "id": "040-fish-market-tsukiji-outer-market"
+   },
+   {
+    "id": "157-tsukiji-yamacho"
+   },
+   {
+    "id": "108-onigiri-marutoyo"
+   },
+   {
+    "id": "134-solatsuki"
+   },
+   {
+    "id": "159-turret-coffee"
+   },
+   {
+    "n": "Tsukiji Hongan-ji",
+    "lat": 35.6665,
+    "lng": 139.7724,
+    "q": "Maze 30.8, Moon W5-8"
+   },
+   {
+    "id": "056-hamarikyu-gardens"
+   },
+   {
+    "n": "Wasserbus nach Asakusa (Anleger)",
+    "lat": 35.7104,
+    "lng": 139.7978,
+    "q": "DK S. 26 bis 27, Moon W6-30"
+   }
+  ]
+ },
+ {
+  "id": "R7",
+  "name": "Toyosu und Odaiba (Regentag)",
+  "info": "Yurikamome oder Taxi · wenig zu Fuß · nicht So",
+  "extra": "Ryu Sushi ist nicht vegetarisch. Auktion 5:30 bis 6:30, Galerieplätze werden verlost.",
+  "stops": [
+   {
+    "n": "Toyosu-Markt, Galerie",
+    "lat": 35.645,
+    "lng": 139.7845,
+    "q": "Maze 30.9, Moon J"
+   },
+   {
+    "n": "Senkyaku Banrai",
+    "lat": 35.6447,
+    "lng": 139.7818,
+    "q": "LP"
+   },
+   {
+    "id": "120-ryu-sushi"
+   },
+   {
+    "n": "teamLab Planets",
+    "lat": 35.6492,
+    "lng": 139.7898,
+    "q": "LP"
+   },
+   {
+    "n": "Miraikan",
+    "lat": 35.619,
+    "lng": 139.7765,
+    "q": "Maze K31"
+   },
+   {
+    "id": "161-unicorn-gundam"
+   }
+  ]
+ },
+ {
+  "id": "R8",
+  "name": "Meiji-Schrein, Harajuku, Omotesandō, Shibuya",
+  "info": "Hanzōmon direkt · ca. 5 km · Nezu Museum nicht Mo",
+  "extra": "Ohne Kartenpunkt: Hiroba im Crayon House, vegetarisch, Kinderbuchladen (Moon W3-1). Abends auch Tofu Sorano.",
+  "stops": [
+   {
+    "id": "165-yoyogi-park"
+   },
+   {
+    "id": "089-meiji-jingu"
+   },
+   {
+    "id": "141-takeshita-street"
+   },
+   {
+    "id": "181-anakuma-cafe-harajuku"
+   },
+   {
+    "id": "182-peanuts-cafe-sunny-side-kitchen"
+   },
+   {
+    "id": "155-tokyu-plaza-harajuku-harakado"
+   },
+   {
+    "id": "075-kiddy-land"
+   },
+   {
+    "id": "107-omotesando-hills"
+   },
+   {
+    "id": "099-nezu-museum"
+   },
+   {
+    "id": "028-cat-st-top-entrance"
+   },
+   {
+    "id": "096-number-sugar"
+   },
+   {
+    "id": "092-miyashita-park"
+   },
+   {
+    "id": "129-shibuya-parco"
+   },
+   {
+    "id": "113-pokemon-center-shibuya"
+   },
+   {
+    "id": "128-shibuya-crossing"
+   },
+   {
+    "id": "055-hachiko-statue"
+   },
+   {
+    "id": "085-masaka-vegan-izakaya"
+   }
+  ]
+ },
+ {
+  "id": "R9",
+  "name": "Shiba, Azabudai, Roppongi, Akasaka",
+  "info": "Ōedo direkt · ca. 6 km · täglich",
+  "extra": "Ohne Kartenpunkt: Kamikatz Taproom (Moon W4-7), Mamegen Senbei (Moon W4-13). teamLab-Tickets ca. 2 Monate vorher.",
+  "stops": [
+   {
+    "id": "127-shibadaimon-sarashina-nunoya"
+   },
+   {
+    "n": "Zōjō-ji",
+    "lat": 35.6575,
+    "lng": 139.7484,
+    "q": "Moon W4-3, Maze K2"
+   },
+   {
+    "n": "Tokyo Tower",
+    "lat": 35.6586,
+    "lng": 139.7454,
+    "q": "Moon W4"
+   },
+   {
+    "id": "011-azabudai-hills"
+   },
+   {
+    "id": "176-teamlab-borderless:-mori-building-digital-art-museum"
+   },
+   {
+    "id": "118-reiyukai-shakaden-temple"
+   },
+   {
+    "id": "037-famima-flagship-store"
+   },
+   {
+    "id": "020-bricolage-bread-co."
+   },
+   {
+    "id": "069-kapital-legs-roppongi"
+   },
+   {
+    "n": "Mori Art Museum, Roppongi Hills",
+    "lat": 35.6604,
+    "lng": 139.7292,
+    "q": "Moon W4"
+   },
+   {
+    "n": "Japan Traditional Crafts Aoyama Square",
+    "lat": 35.6716,
+    "lng": 139.7263,
+    "q": "Maze 20.5"
+   },
+   {
+    "id": "156-toyokawa-inari-betsuin"
+   },
+   {
+    "id": "139-toraya-akasaka-main-store"
+   },
+   {
+    "id": "060-hie-shrine"
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "name": "Okushibuya, Yoyogi-Uehara, Shinjuku am Abend",
+  "info": "Hanzōmon hin, Ōedo zurück · ca. 4 km plus Bahn",
+  "extra": "Zwischen Nishihara und Shinjuku Bahn nehmen. Ohne Kartenpunkt: Green Spot in Yoyogi (Kyō-yasai, Moon W3-23).",
+  "stops": [
+   {
+    "id": "145-the-monocle-shop-tokyo"
+   },
+   {
+    "id": "042-fuglen-tokyo"
+   },
+   {
+    "id": "045-fumigrafico"
+   },
+   {
+    "id": "058-haritts-donuts-coffee"
+   },
+   {
+    "id": "178-bien-etre-maison"
+   },
+   {
+    "id": "172-kasiki"
+   },
+   {
+    "id": "116-rototo-store"
+   },
+   {
+    "id": "021-bullpen"
+   },
+   {
+    "id": "079-kurihara-tofu-shop"
+   },
+   {
+    "id": "197-beams-fennica"
+   },
+   {
+    "id": "013-beams-japan"
+   },
+   {
+    "id": "049-godzilla-store-tokyo"
+   },
+   {
+    "id": "051-gyoza-no-fukuho"
+   },
+   {
+    "id": "151-south-observation-deck-tokyo-metropolitan-government-building-no.-1"
+   },
+   {
+    "id": "106-omoide-yokocho-memory-lane"
+   },
+   {
+    "id": "047-godzilla-head"
+   }
+  ]
+ },
+ {
+  "id": "R11",
+  "name": "Shimokitazawa, Gōtoku-ji, Todoroki",
+  "info": "Hanzōmon bis Shibuya, dann Keiō und Setagaya-Linie · ca. 4 km plus Bahn",
+  "extra": "Zwischen den Stationen Bahn nehmen. Gōtoku-ji mit der Setagaya-Straßenbahn.",
+  "stops": [
+   {
+    "id": "018-bonus-track"
+   },
+   {
+    "id": "036-et-the-cultural-coffeehouse"
+   },
+   {
+    "id": "053-hiroki-okonomiyaki"
+   },
+   {
+    "id": "052-g-toku-ji"
+   },
+   {
+    "id": "148-todoroki-ravine-park"
+   },
+   {
+    "id": "030-d-department-tokyo"
+   }
+  ]
+ },
+ {
+  "id": "R12",
+  "name": "Ikebukuro, Sugamo, Komagome, Rikugien",
+  "info": "Ōedo bis Kasuga, dann Mita-Linie · ca. 4 km plus Bahn",
+  "extra": "Ikebukuro bis Sugamo mit der Bahn.",
+  "stops": [
+   {
+    "id": "179-pok-mon-center-mega-tokyo-pikachu-sweets"
+   },
+   {
+    "id": "184-pokemon-card-station-mega-tokyo"
+   },
+   {
+    "id": "012-bandai-namco-cross-store-tokyo"
+   },
+   {
+    "id": "137-sunshine-aquarium"
+   },
+   {
+    "id": "126-sennari-monaka-sugamo"
+   },
+   {
+    "id": "078-komagome-myogi-shrine"
+   },
+   {
+    "n": "Rikugien, Haupteingang",
+    "lat": 35.73,
+    "lng": 139.7466,
+    "q": "Maze K24, Moon H"
+   }
+  ]
+ },
+ {
+  "id": "R13",
+  "name": "Akihabara und Kanda",
+  "info": "Ōedo bis Ueno-okachimachi · ca. 3 km · So Fußgängerzone",
+  "extra": "",
+  "stops": [
+   {
+    "id": "000-2k540-aki-oka-artisan"
+   },
+   {
+    "id": "005-akihabara-gachapon-hall"
+   },
+   {
+    "id": "004-akihabara-electric-town"
+   },
+   {
+    "id": "084-manseibashi-station-remains"
+   },
+   {
+    "id": "188-mod-tokyo"
+   },
+   {
+    "n": "Kanda Myōjin",
+    "lat": 35.702,
+    "lng": 139.768,
+    "q": "Maze K22"
+   },
+   {
+    "n": "Origami Kaikan",
+    "lat": 35.7031,
+    "lng": 139.7655,
+    "q": "DK S. 72 bis 73"
+   },
+   {
+    "n": "Yushima Tenjin",
+    "lat": 35.7077,
+    "lng": 139.7681,
+    "q": "Maze K22"
+   }
+  ]
+ },
+ {
+  "id": "F",
+  "name": "Feuerwerk Sa 31.07.: Kuramae bis Sumida Park",
+  "info": "Ōedo bis Kuramae · ca. 3 km · nachmittags",
+  "extra": "Rund eine Million Besucher, früh da sein. Weitere Sicht laut DK zwischen Shirahige- und Kototoi-Brücke.",
+  "stops": [
+   {
+    "id": "088-mclean-old-fashioned-diner"
+   },
+   {
+    "id": "171-kakimori"
+   },
+   {
+    "id": "152-tokyo-riverside-distillery-by-ethical-spirits-craft-gin"
+   },
+   {
+    "n": "Komagata-Brücke, Sichtpunkt",
+    "lat": 35.7085,
+    "lng": 139.7962,
+    "q": "DK S. 74 bis 75"
+   },
+   {
+    "n": "Sumida Park, Sichtpunkt",
+    "lat": 35.7135,
+    "lng": 139.8,
+    "q": "Moon W6-29"
+   }
+  ]
+ }
+]

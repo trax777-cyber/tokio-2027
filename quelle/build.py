@@ -6,6 +6,8 @@ here = pathlib.Path(__file__).parent
 root = here.parent
 data = json.dumps(json.loads((here / "orte.json").read_text()), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 src = (here / "app.src.html").read_text().replace("__DATA__", data, 1)
+routen = json.dumps(json.loads((here / "routen.json").read_text()), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+src = src.replace("__ROUTEN__", routen, 1)
 i = src.index('<div class="app">')
 head = ('<!DOCTYPE html>\n<html lang="de">\n<head>\n<meta charset="UTF-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
