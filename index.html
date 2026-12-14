@@ -17,6 +17,9 @@
 <title>Tokio 2027 Orte</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <script src="vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<script src="vendor/maplibre/maplibre-gl.js"></script>
+<script src="vendor/maplibre/leaflet-maplibre-gl.js"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css">
 <style>
   :root {
@@ -247,8 +250,8 @@
   .map-view { display: flex; flex-direction: column; }
   .map-box { flex: 1; min-height: 0; position: relative; isolation: isolate; z-index: var(--z-map); background: var(--paper-2); overflow: hidden; }
   #map { position: absolute; inset: 0; background: var(--paper-2); font-family: var(--sans); }
-  #map .tiles-light { filter: saturate(.45) brightness(1.03); }
-  #map .tiles-dark { filter: invert(1) hue-rotate(180deg) saturate(.4) brightness(.85) contrast(.9); }
+  #map .tiles-esri { filter: saturate(.45) brightness(1.03); }
+  #map.map-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) saturate(.5) brightness(.85) contrast(.9); }
   #map .leaflet-control-zoom a, .home-ctl a {
     background: var(--card); color: var(--ink); border-color: var(--line);
     width: 44px; height: 44px; line-height: 44px; font-size: var(--fs-h3);
@@ -1068,20 +1071,54 @@ const Map2 = (() => {
   };
   const COLORS = { food: "--vermillion", cafe: "--gold", shop: "--indigo", calm: "--sage", misc: "--ink-soft" };
 
+  // Kartenhintergrund: OpenFreeMap (Vektorkarte, Stil Positron) über MapLibre. Beschriftung nur lateinisch und nur Stadtteile,
+  // größere Straßen und Gewässer. Ohne WebGL oder wenn der Stil nicht lädt: Esri-Straßenkarte (Rasterkacheln, Beschriftung fest).
+  const OFM_STYLE = "https://tiles.openfreemap.org/styles/positron";
+  let ofmStyle = null, tileGen = 0;
+  function zuschnitt(st) {
+    const name = ["coalesce", ["get", "name:en"], ["get", "name:latin"]];
+    const weg = /^(highway-name-path|highway-name-minor|highway-shield|road_shield|waterway_line_label|airport)/;
+    st = JSON.parse(JSON.stringify(st));
+    st.layers = st.layers.filter(l => !weg.test(l.id)).map(l => {
+      if (l.type !== "symbol" || !l.layout || !l.layout["text-field"]) return l;
+      l.layout["text-field"] = name;
+      if (l.id === "highway-name-major") l.minzoom = 15;
+      if (l.id === "label_other") l.minzoom = 12;
+      return l;
+    });
+    return st;
+  }
+  function esriTiles() {
+    const t = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, maxNativeZoom: 19, className: "tiles-esri",
+      attribution: 'Karte © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, © OpenStreetMap'
+    });
+    t.on("tileerror", onTileError); t.on("tileload", onTileLoad);
+    return t;
+  }
+  function glOk() {
+    if (!window.maplibregl || !L.maplibreGL) return false;
+    try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch (e) { return false; }
+  }
   function setTiles() {
     const want = isDark();
     if (tiles && dark === want) return;
     dark = want;
-    if (tiles) map.removeLayer(tiles);
-    // Esri-Straßenkarte: in Tokio Kacheln bis Zoom 19 (Light/Dark Gray Canvas hat in Japan nur bis Zoom 13 echte Daten, darüber unscharf)
-    // Farben per CSS-Filter gedämpft, im Dunkelmodus invertiert (Esri bietet die Straßenkarte nicht dunkel an)
-    tiles = L.layerGroup([
-      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
-        maxZoom: 19, maxNativeZoom: 19, className: want ? "tiles-dark" : "tiles-light",
-        attribution: 'Karte © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, © OpenStreetMap'
-      })
-    ]).addTo(map);
-    tiles.eachLayer(l => { l.on("tileerror", onTileError); l.on("tileload", onTileLoad); });
+    $("map").classList.toggle("map-dark", want);   // Dunkelmodus: Karte per CSS-Filter invertiert (gilt für beide Hintergründe)
+    if (tiles) return;
+    const gen = ++tileGen;
+    const useEsri = () => { if (gen !== tileGen || tiles) return; tiles = esriTiles().addTo(map); };
+    if (!glOk()) return useEsri();
+    const go = st => {
+      if (gen !== tileGen || tiles) return;
+      tiles = L.maplibreGL({ style: zuschnitt(st), attribution: 'Karte © <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(map);
+      const gl = tiles.getMaplibreMap && tiles.getMaplibreMap();
+      if (gl) { gl.on("error", onTileError); gl.on("data", e => { if (e.dataType === "source" && e.tile) onTileLoad(); }); }
+    };
+    if (ofmStyle) return go(ofmStyle);
+    fetch(OFM_STYLE).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(st => { ofmStyle = st; go(st); })
+      .catch(useEsri);
   }
 
   function build() {
@@ -1109,7 +1146,7 @@ const Map2 = (() => {
       }
     });
     ShapeMarker = L.CircleMarker.extend({ options: { shape: "food" }, _updatePath() { this._renderer._updateShape(this); } });
-    map = L.map("map", { zoomControl: false, renderer: L.canvas({ tolerance: 10 }) });   // Canvas: +10 px Trefferfläche rund um jeden Punkt
+    map = L.map("map", { zoomControl: false, maxZoom: 19, renderer: L.canvas({ tolerance: 10 }) });   // Canvas: +10 px Trefferfläche rund um jeden Punkt
     L.control.zoom({ position: "topright", zoomInTitle: "Hineinzoomen", zoomOutTitle: "Herauszoomen" }).addTo(map);
     const Home = L.Control.extend({
       options: { position: "topright" },

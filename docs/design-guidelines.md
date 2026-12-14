@@ -399,7 +399,7 @@ Hintergrund: WCAG 2.2 verlangt mindestens 24 × 24 px (Kriterium 2.5.8, AA). App
 | App-Datei | eine Datei, ca. 168 KB, enthält alle Orte | bleibt (186 Orte sind klein) |
 | Schriften | Google Fonts von fremden Servern | **umgesetzt:** selbst mitgeliefert (`vendor/fonts`, 327 KB; Source Sans 3 und Shippori Mincho 700 nur mit Latein und den Kanji der Oberfläche) |
 | Karten-Bibliothek | Leaflet 1.9.4 von cdnjs | **umgesetzt:** `vendor/leaflet` (144 KB) |
-| Karten-Kacheln | Esri World Street Map (gedämpft, dunkel invertiert) | bleiben online |
+| Karten-Kacheln | OpenFreeMap Positron über MapLibre, nur lateinische Beschriftung (Ersatz: Esri World Street Map) | bleiben online |
 | Offline | `manifest.webmanifest` vorhanden, **kein Service Worker** | **umgesetzt:** `sw.js` legt App, Schriften und Leaflet beim ersten Besuch ab (ca. 34 Dateien). Online holt die App zuerst die neueste Fassung (4 s Geduld), offline nimmt sie die gemerkte. Liste, Merkliste, Notizen und Punkte auf der Karte laufen ohne Netz, der Kartenhintergrund nicht (Hinweis erscheint). Außerdem die Ein-Datei-Fassung `Tokio-2027-offline.html` (772 KB) für den Mac |
 | Messziele | nicht gemessen | Core Web Vitals im „guten“ Bereich: LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1 (mit Lighthouse messen) |
 

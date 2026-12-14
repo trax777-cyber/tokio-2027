@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-14 · Kartenhintergrund: OpenFreeMap-Vektorkarte mit lateinischer Beschriftung
+Kontext:      Nach dem Wechsel auf die Esri-Straßenkarte meldete der Nutzer zu viele Beschriftungen, vor allem japanische. Bei Rasterkacheln ist die Beschriftung eingebrannt und nicht steuerbar.
+Entscheidung: OpenFreeMap (frei, ohne Schlüssel, OpenStreetMap-Daten), Stil Positron, gezeichnet mit MapLibre GL JS über die MapLibre-Leaflet-Brücke (beide in `vendor/maplibre/`). Der Stil wird beim Laden zugeschnitten: Beschriftung nur `name:en`, sonst `name:latin` (keine japanischen Schriftzeichen), Straßennamen nur Hauptstraßen ab Zoom 15, Stadtteile ab Zoom 12, keine Wege- und Nebenstraßennamen, keine Straßennummern, kein Flughafen-Symbol. Dunkelmodus per CSS-Filter. Ohne WebGL oder wenn der Stil nicht lädt: Esri-Straßenkarte als Ersatz.
+Alternativen: CARTO ohne Beschriftung (verworfen: API-Schlüssel nötig), Stadia/MapTiler (verworfen: Schlüssel oder Domain-Anmeldung), Esri Light Gray ohne Beschriftung (verworfen: in Japan nur bis Zoom 13).
+Folgen:       App-Code wächst um etwa 1 MB (MapLibre), Mac-Datei auf rund 2 MB. Vektorkarte braucht WebGL. Wenige Orte ohne lateinischen Namen bleiben unbeschriftet. OpenFreeMap ist ein spendenfinanziertes Projekt ohne Zusage zur Verfügbarkeit; fällt es aus, greift die Esri-Karte.
+
 ## 2026-12-14 · Kartenhintergrund: Esri-Straßenkarte statt Light Gray Canvas
 Kontext:      Der Nutzer meldete, die Karte werde beim Hineinzoomen unscharf. Ursache: Esri Light/Dark Gray Canvas hat laut Dienstbeschreibung außerhalb von Nordamerika, Europa und einigen anderen Regionen nur bis Zoom 13 echte Daten, Japan gehört nicht zu den Regionen mit Zoom 14 bis 16. Darüber wurden Kacheln hochskaliert. Der Dienst ist zudem „in mature support; no longer updated“.
 Entscheidung: Esri World_Street_Map (Kacheln in Tokio bis Zoom 19 geprüft, Gebäude und Läden sichtbar), eine Ebene mit Beschriftung. Farben per CSS-Filter gedämpft (`.tiles-light`), im Dunkelmodus invertiert (`.tiles-dark`), weil Esri die Straßenkarte nicht dunkel anbietet.

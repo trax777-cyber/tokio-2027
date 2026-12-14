@@ -45,10 +45,15 @@ def inline_css(path):
     css = re.sub(r"url\(([\w.\-\[\]]+\.woff2)\)", font, css)
     return re.sub(r"url\(images/[^)]+\)", "none", css)
 page = (root / "index.html").read_text(encoding="utf-8")
+def vjs(path):
+    return re.sub(r"//# sourceMappingURL=\S+", "", (root / path).read_text(encoding="utf-8")).replace("</script", "<\\/script")
 js = (root / "vendor/leaflet/leaflet.js").read_text(encoding="utf-8").replace("//# sourceMappingURL=leaflet.js.map", "").replace("</script", "<\\/script")
 for old, new in [
     ('<link rel="stylesheet" href="vendor/leaflet/leaflet.css">', "<style>" + inline_css("vendor/leaflet/leaflet.css") + "</style>"),
     ('<script src="vendor/leaflet/leaflet.js"></script>', "<script>" + js + "</script>"),
+    ('<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">', "<style>" + inline_css("vendor/maplibre/maplibre-gl.css") + "</style>"),
+    ('<script src="vendor/maplibre/maplibre-gl.js"></script>', "<script>" + vjs("vendor/maplibre/maplibre-gl.js") + "</script>"),
+    ('<script src="vendor/maplibre/leaflet-maplibre-gl.js"></script>', "<script>" + vjs("vendor/maplibre/leaflet-maplibre-gl.js") + "</script>"),
     ('<link rel="stylesheet" href="vendor/fonts/fonts.css">', "<style>" + inline_css("vendor/fonts/fonts.css") + "</style>"),
     ('<link rel="manifest" href="manifest.webmanifest">\n', ""),
 ]:
