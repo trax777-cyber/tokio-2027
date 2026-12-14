@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-14 · Kartenhintergrund: Esri-Straßenkarte statt Light Gray Canvas
+Kontext:      Der Nutzer meldete, die Karte werde beim Hineinzoomen unscharf. Ursache: Esri Light/Dark Gray Canvas hat laut Dienstbeschreibung außerhalb von Nordamerika, Europa und einigen anderen Regionen nur bis Zoom 13 echte Daten, Japan gehört nicht zu den Regionen mit Zoom 14 bis 16. Darüber wurden Kacheln hochskaliert. Der Dienst ist zudem „in mature support; no longer updated“.
+Entscheidung: Esri World_Street_Map (Kacheln in Tokio bis Zoom 19 geprüft, Gebäude und Läden sichtbar), eine Ebene mit Beschriftung. Farben per CSS-Filter gedämpft (`.tiles-light`), im Dunkelmodus invertiert (`.tiles-dark`), weil Esri die Straßenkarte nicht dunkel anbietet.
+Alternativen: CARTO Positron (verworfen: verlangt inzwischen einen API-Schlüssel), OpenStreetMap-Standardkacheln (verworfen: Nutzungsregeln für Apps streng, sehr bunt), Retina-Kacheln mit `detectRetina` (verworfen: Beschriftung würde zu klein).
+Folgen:       Karte wirkt etwas farbiger als vorher. Dunkelmodus per Filter ist eine Annäherung. Kacheln bleiben online, offline kein Hintergrund. World_Street_Map ist ebenfalls ein älterer Esri-Rasterdienst; fällt er weg, zeigt die App „Kartenhintergrund fehlt“.
+
 ## 2026-12-14 · Fußwege und Öffi-Abschnitte in den Routen
 Kontext:      Der Nutzer will auf der Route den Fußweg oder den möglichen Öffi-Weg sehen, nicht live, aber in der App abgebildet. Bisher war die Linie Luftlinie.
 Entscheidung: Fußwege mit dem OpenStreetMap-Fußrouting (OSRM, routing.openstreetmap.de) einmalig berechnet und als kodierte Linien in `quelle/routen.json` gespeichert (`linien`, je Station `weg`, `fuss_km`, `fuss_min`). Die App rechnet nichts nach und braucht keinen Dienst, der Offline-Start bleibt. Karte: Fußweg rot durchgezogen, Bahn blau gestrichelt, Boot blau gepunktet, Bahnhöfe und Anleger als blaue Punkte. Liste: unter jeder Station der Abschnitt zur nächsten („zu Fuß 380 m, ca. 5 Min.“ oder „Bahn: Odakyū-Linie …“). Öffi-Abschnitte: R6 Boot Hamarikyū bis Asakusa, R7 Yurikamome, R10 Keiō-Neue-Linie, R11 Odakyū und Setagaya/Den-en-toshi/Ōimachi, R12 Yamanote. Gehzeit mit 4,5 km/h, ohne Aufenthalte.

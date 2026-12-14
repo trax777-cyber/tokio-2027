@@ -231,6 +231,8 @@
   .map-view { display: flex; flex-direction: column; }
   .map-box { flex: 1; min-height: 0; position: relative; isolation: isolate; z-index: var(--z-map); background: var(--paper-2); overflow: hidden; }
   #map { position: absolute; inset: 0; background: var(--paper-2); font-family: var(--sans); }
+  #map .tiles-light { filter: saturate(.45) brightness(1.03); }
+  #map .tiles-dark { filter: invert(1) hue-rotate(180deg) saturate(.4) brightness(.85) contrast(.9); }
   #map .leaflet-control-zoom a, .home-ctl a {
     background: var(--card); color: var(--ink); border-color: var(--line);
     width: 44px; height: 44px; line-height: 44px; font-size: var(--fs-h3);
@@ -1053,11 +1055,13 @@ const Map2 = (() => {
     if (tiles && dark === want) return;
     dark = want;
     if (tiles) map.removeLayer(tiles);
-    const base = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/" + (want ? "World_Dark_Gray" : "World_Light_Gray");
-    const opts = { maxZoom: 19, maxNativeZoom: 16 };
+    // Esri-Straßenkarte: in Tokio Kacheln bis Zoom 19 (Light/Dark Gray Canvas hat in Japan nur bis Zoom 13 echte Daten, darüber unscharf)
+    // Farben per CSS-Filter gedämpft, im Dunkelmodus invertiert (Esri bietet die Straßenkarte nicht dunkel an)
     tiles = L.layerGroup([
-      L.tileLayer(base + "_Base/MapServer/tile/{z}/{y}/{x}", { ...opts, attribution: 'Karte © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, © OpenStreetMap' }),
-      L.tileLayer(base + "_Reference/MapServer/tile/{z}/{y}/{x}", opts)
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 19, maxNativeZoom: 19, className: want ? "tiles-dark" : "tiles-light",
+        attribution: 'Karte © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, © OpenStreetMap'
+      })
     ]).addTo(map);
     tiles.eachLayer(l => { l.on("tileerror", onTileError); l.on("tileload", onTileLoad); });
   }
