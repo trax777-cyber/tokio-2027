@@ -2,6 +2,12 @@
 
 Eine Zeile bis ein Absatz pro Entscheidung. Vorlage: `docs/design-guidelines.md`, Anhang A. Neueste zuerst.
 
+## 2026-12-16 · Routen aus der App entfernt
+Kontext:      Der Nutzer fand die Routen auf der Karte zu unübersichtlich und wollte sie vollständig aus der App haben.
+Entscheidung: Auswahl „Route“, Routenlinien, Stationsnummern, Stationsliste und `quelle/routen.json` entfernt, `build.py` setzt kein `ROUTEN` mehr ein. Kartenhintergrund (OpenFreeMap, Einträge vom 14.12.) bleibt. Der Routenvorschlag als Text liegt weiter in my-brain (`projects/japan-2027/routen-vorschlag.md`).
+Alternativen: Routen nur ausblenden oder hinter einem Schalter verstecken (verworfen: Nutzer wollte sie ganz entfernt).
+Folgen:       Die Einträge „Routen auf der Karte“ und „Fußwege und Öffi-Abschnitte“ vom 14.12. sind überholt. Daten und Code liegen in der Git-Geschichte (Commit 4ad3e29), falls die Routen später wiederkommen sollen. Der gespeicherte Wert `tokio-route` im Browser wird nicht mehr gelesen.
+
 ## 2026-12-14 · Kartenhintergrund: OpenFreeMap-Vektorkarte mit lateinischer Beschriftung
 Kontext:      Nach dem Wechsel auf die Esri-Straßenkarte meldete der Nutzer zu viele Beschriftungen, vor allem japanische. Bei Rasterkacheln ist die Beschriftung eingebrannt und nicht steuerbar.
 Entscheidung: OpenFreeMap (frei, ohne Schlüssel, OpenStreetMap-Daten), Stil Positron, gezeichnet mit MapLibre GL JS über die MapLibre-Leaflet-Brücke (beide in `vendor/maplibre/`). Der Stil wird beim Laden zugeschnitten: Beschriftung nur `name:en`, sonst `name:latin` (keine japanischen Schriftzeichen), Straßennamen nur Hauptstraßen ab Zoom 15, Stadtteile ab Zoom 12, keine Wege- und Nebenstraßennamen, keine Straßennummern, kein Flughafen-Symbol. Dunkelmodus per CSS-Filter. Ohne WebGL oder wenn der Stil nicht lädt: Esri-Straßenkarte als Ersatz.

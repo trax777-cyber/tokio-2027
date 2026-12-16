@@ -260,27 +260,6 @@
   .legend i.sh-shop { width: 10px; height: 10px; }
   .legend i.sh-calm { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
   .legend i.sh-misc { border-radius: 50%; }
-  /* ---------- Routen (Vorschlag aus Reiseführern und App-Orten) ---------- */
-  .route-bar { display: flex; align-items: center; gap: var(--s-2h); padding: var(--s-2) var(--s-4); background: var(--paper); border-bottom: 1px solid var(--line); }
-  .route-bar label { font-size: var(--fs-small); font-weight: 600; color: var(--ink-soft); flex: none; }
-  .route-bar select { min-height: 44px; padding-block: var(--s-2); }
-  .route-panel { max-height: 38vh; overflow-y: auto; padding: var(--s-2) var(--s-4) var(--s-3); background: var(--paper); border-top: 1px solid var(--line); font-size: var(--fs-small); }
-  .route-panel .r-info { color: var(--ink-soft); margin: 0 0 var(--s-1); }
-  .route-panel .r-extra { color: var(--ink-soft); margin: var(--s-2) 0 0; }
-  .route-panel summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
-  .route-panel ol { list-style: none; margin: 0; padding: 0; }
-  .route-panel li { display: flex; align-items: center; gap: var(--s-2); border-top: 1px solid var(--line); }
-  .route-panel li > button:first-child { flex: 1; display: flex; align-items: center; gap: var(--s-2h); min-height: 44px; padding: var(--s-1) 0; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
-  .route-panel li.r-leg { display: block; border-top: 0; padding: 0 0 var(--s-1) 38px; font-size: var(--fs-label); color: var(--ink-soft); }
-  .route-panel li.r-oeffi { color: var(--indigo); font-weight: 600; }
-  .route-panel .r-src { display: block; font-size: var(--fs-label); color: var(--ink-soft); }
-  .route-panel .small-r { flex: none; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-m); border: 1px solid var(--line); background: var(--paper-2); color: var(--ink); font: inherit; font-size: var(--fs-label); font-weight: 600; cursor: pointer; }
-  .r-num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: var(--fs-label); font-weight: 700; font-variant-numeric: tabular-nums; background: var(--vermillion); color: var(--paper); border: 2px solid var(--card); }
-  .r-num.buch { background: var(--card); color: var(--ink); border: 2px dashed var(--vermillion); }
-  .r-pin { display: grid; place-items: center; }
-  body.has-route #map canvas { opacity: 0.4; }   /* übrige Orte blasser, die Route liegt als SVG darüber */
-  @media (max-width: 1023px) { body.has-route .legend { display: none; } .route-panel { max-height: 40vh; } }
-  .r-pin .r-num { box-shadow: var(--elev-1); }
   .map-note {
     padding: 10px var(--s-4); font-size: var(--fs-small); color: var(--ink-soft); border-top: 1px solid var(--line);
     background: var(--paper);
@@ -533,16 +512,11 @@
     </section>
 
     <section class="view map-view" id="view-karte" aria-label="Karte" hidden>
-      <div class="route-bar">
-        <label for="route">Route</label>
-        <select id="route"><option value="">Keine Route</option></select>
-      </div>
       <div class="map-box">
         <p class="sr" id="map-hint">Zusatzansicht. Alle Orte stehen auch in der Liste und sind dort mit Tastatur und Bildschirmleser bedienbar.</p>
         <div id="map" aria-label="Karte der Orte" aria-describedby="map-hint"></div>
         <div class="legend" id="legend"></div>
       </div>
-      <div class="route-panel" id="route-panel" hidden></div>
       <div class="map-note" id="map-note"></div>
     </section>
 
@@ -604,7 +578,6 @@
 
 <script>
 const DATA = __DATA__;
-const ROUTEN = __ROUTEN__;   // Routenvorschlag 14.12.2026 (quelle/routen.json): Stationen mit id = App-Ort, mit n/lat/lng = aus einem Reiseführer, Lage ungefähr
 DATA.forEach(d => { d.lat = parseFloat(d.lat); d.lng = parseFloat(d.lng); });
 
 const KAT = {
@@ -1044,7 +1017,7 @@ const TOKYO_BOUNDS = [[35.585, 139.625], [35.775, 139.835]];
 const NEAR_TOKYO = d => d.lat > 35.2 && d.lat < 36.1 && d.lng > 138.9 && d.lng < 140.4;
 
 const Map2 = (() => {
-  let map = null, tiles = null, layer = null, dark = null, lastRows = [], ShapeMarker = null, routeLayer = null, route = null, routePins = [], routeSvg = null;
+  let map = null, tiles = null, layer = null, dark = null, lastRows = [], ShapeMarker = null;
   const mq = matchMedia("(prefers-color-scheme: dark)");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const isDark = () => {
@@ -1144,7 +1117,6 @@ const Map2 = (() => {
     map.attributionControl.setPrefix(false);
     map.fitBounds(TOKYO_BOUNDS);
     layer = L.layerGroup().addTo(map);
-    routeLayer = L.layerGroup().addTo(map);
     map.on("zoomend", () => render(lastRows));   // Punktgröße folgt dem Zoom (erst nach dem ersten Zeichnen, sonst fehlt die Ebene)
     setTiles();
     if (mq.addEventListener) mq.addEventListener("change", () => { setTiles(); render(lastRows); });
@@ -1159,7 +1131,6 @@ const Map2 = (() => {
     const first = !map;
     if (first && !build()) return;
     map.invalidateSize();
-    if (first) drawRoute(true);
     layer.clearLayers();
     const card = css("--card");
     // Punktgröße nach Zoom: im Überblick klein (Gedränge), ab Zoom 14 mit 24 px Durchmesser; Trefferfläche immer mind. 36 px
@@ -1214,46 +1185,6 @@ const Map2 = (() => {
       (tilesFailed ? `<br>Kartenhintergrund fehlt (offline?).` : "");
   }
 
-  // Route: Fußwege (rot), Bahn und Boot (blau), Bahnhöfe und nummerierte Stationen
-  function drawRoute(fit) {
-    if (!map) return;
-    routeLayer.clearLayers(); routePins = [];
-    if (!route) return;
-    const all = route.stops.map(routeStop).filter(Boolean), pts = all.filter(p => !p.via);
-    const svg = routeSvg || (routeSvg = L.svg());
-    // Wege: Fußweg rot und durchgezogen (OpenStreetMap-Routing, fest gespeichert), Bahn und Boot blau gestrichelt
-    (route.linien || []).forEach(l => {
-      const fuss = l.art === "fuss";
-      const line = L.polyline(decodeLine(l.p), fuss
-        ? { color: css("--vermillion"), weight: 5, opacity: 0.85, lineCap: "round", lineJoin: "round", interactive: false, renderer: svg }
-        : { color: css("--indigo"), weight: 4, opacity: 0.9, dashArray: l.art === "boot" ? "2 8" : "10 8", lineCap: "round", renderer: svg });
-      if (!fuss) line.bindTooltip((l.art === "boot" ? "Boot: " : "Bahn: ") + esc(l.text), { sticky: true });
-      line.addTo(routeLayer);
-    });
-    all.filter(p => p.via).forEach(p => {   // Bahnhöfe und Anleger
-      L.circleMarker([p.lat, p.lng], { radius: 6, color: css("--card"), weight: 2, fillColor: css("--indigo"), fillOpacity: 1, renderer: svg })
-        .bindTooltip(esc(p.name), { direction: "top", offset: [0, -6] }).addTo(routeLayer);
-    });
-    pts.forEach((p, i) => {
-      const icon = L.divIcon({ className: "r-pin", iconSize: [40, 40], html: `<span class="r-num${p.buch ? " buch" : ""}">${i + 1}</span>` });
-      const m = L.marker([p.lat, p.lng], { icon, title: `${i + 1}. ${p.name}`, keyboard: false, zIndexOffset: 1000 });
-      m.bindTooltip(`${i + 1}. ${esc(p.name)}` + (p.buch ? `<br><span style="font-weight:400">${esc(p.q)} · Lage ungefähr</span>` : ""), { direction: "top", offset: [0, -16] });
-      if (!p.buch) m.on("click", () => openDetail(p.id));
-      m.addTo(routeLayer); routePins.push(m);
-    });
-    if (fit && pts.length) setTimeout(() => {   // erst nach dem Layout, sonst passt die Karte auf eine Größe von 0
-      map.invalidateSize();
-      map.fitBounds(L.latLngBounds(pts.map(p => [p.lat, p.lng])), { padding: [36, 36], maxZoom: 16 });
-    }, 0);
-  }
-  function setRoute(r, fit) { route = r; if (map) drawRoute(fit); }   // ohne Karte zeichnet render() die Route beim ersten Aufbau
-  function focusStop(i) {
-    const m = routePins[i];
-    if (!map || !m) return;
-    map.setView(m.getLatLng(), Math.max(map.getZoom(), 16));
-    m.openTooltip();
-  }
-
   function fitAll() {
     const pts = lastRows.filter(hasCoords);
     if (map && pts.length) map.fitBounds(L.latLngBounds(pts.map(d => [d.lat, d.lng])), { padding: [30, 30], maxZoom: 15 });
@@ -1270,66 +1201,8 @@ const Map2 = (() => {
   window.addEventListener("resize", () => { if (map && mapVisible()) map.invalidateSize(); });
 
   $("legend").innerHTML = GROUPS.map(([g, n]) => `<span><i class="sh-${g}" style="background:var(${COLORS[g]})"></i>${n}</span>`).join("");
-  return { render, focus, reveal, fitAll, setRoute, focusStop, drawRoute, resize: () => { if (map) map.invalidateSize(); }, getMap: () => map };
+  return { render, focus, reveal, fitAll, resize: () => { if (map) map.invalidateSize(); }, getMap: () => map };
 })();
-
-/* ---------- Routen ---------- */
-// Google-Polyline (Genauigkeit 5) in Koordinaten umwandeln
-function decodeLine(s) {
-  const out = []; let i = 0, lat = 0, lng = 0;
-  while (i < s.length) {
-    for (let k = 0; k < 2; k++) {
-      let r = 0, sh = 0, b;
-      do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32);
-      const d = r & 1 ? ~(r >> 1) : r >> 1;
-      if (k) lng += d; else lat += d;
-    }
-    out.push([lat / 1e5, lng / 1e5]);
-  }
-  return out;
-}
-function routeStop(st) {
-  if (st.via) return { via: true, name: st.via, lat: st.lat, lng: st.lng, weg: st.weg };
-  if (st.id) {
-    const d = byId.get(st.id);
-    return d && hasCoords(d) ? { id: d.id, name: d.name, lat: +d.lat, lng: +d.lng, weg: st.weg } : null;
-  }
-  return { buch: true, name: st.n, lat: st.lat, lng: st.lng, q: st.q, weg: st.weg };
-}
-const ROUTE_KEY = "tokio-route";
-function renderRoutePanel(r) {
-  const box = $("route-panel");
-  if (!r) { box.hidden = true; box.innerHTML = ""; return; }
-  const all = r.stops.map(routeStop).filter(Boolean), pts = all.filter(p => !p.via), buch = pts.filter(p => p.buch).length;
-  const leg = (w, ziel) => !w ? "" : w.art === "fuss"
-    ? `<li class="r-leg">zu Fuß ${w.m >= 1000 ? (w.m / 1000).toFixed(1).replace(".", ",") + " km" : Math.round(w.m / 10) * 10 + " m"}, ca. ${Math.max(1, Math.round(w.m / 75))} Min.${ziel ? " bis " + esc(ziel) : ""}</li>`
-    : `<li class="r-leg r-oeffi">${w.art === "boot" ? "Boot" : "Bahn"}: ${esc(w.text)}${ziel ? ", bis " + esc(ziel) : ""}</li>`;
-  let n = 0;
-  const rows = all.map(p => p.via ? leg(p.weg, p.name) : leg(p.weg) + (() => { const i = n++; return `<li><button type="button" data-stop="${i}"><span class="r-num${p.buch ? " buch" : ""}" aria-hidden="true">${i + 1}</span><span>${ja(p.name)}${p.buch ? `<span class="r-src">${esc(p.q)}</span>` : ""}</span></button>${p.buch ? "" : `<button type="button" class="small-r" data-open="${esc(p.id)}">Details</button>`}</li>`; })()).join("");
-  box.innerHTML = `<p class="r-info">${esc(r.info)}</p>
-    <details${WIDE.matches ? " open" : ""}><summary>${pts.length} Stationen, davon ${buch} aus Reiseführern (Lage ungefähr)</summary>
-    <ol>${rows}</ol>
-    ${r.extra ? `<p class="r-extra">${esc(r.extra)}</p>` : ""}
-    <p class="r-extra">Rote Linie = Fußweg, berechnet mit OpenStreetMap (Stand Dezember 2026), Gehzeit bei 4,5 km/h ohne Aufenthalte. Blau gestrichelt = Bahn, blau gepunktet = Boot, gerade zwischen den Haltestellen, nicht gleisgenau. Weißer Punkt mit gestricheltem Rand = aus einem Reiseführer, nicht in der App und nicht in Google Maps geprüft.</p></details>`;
-  box.hidden = false;
-}
-function chooseRoute(id, fit) {
-  const r = ROUTEN.find(x => x.id === id) || null;
-  $("route").value = r ? r.id : "";
-  try { localStorage.setItem(ROUTE_KEY, r ? r.id : ""); } catch (e) {}
-  renderRoutePanel(r);
-  document.body.classList.toggle("has-route", !!r);
-  Map2.setRoute(r, fit);
-  Map2.resize();
-}
-$("route").insertAdjacentHTML("beforeend", ROUTEN.map(r => `<option value="${esc(r.id)}">${esc(r.id === "F" ? r.name : r.id + " " + r.name)}</option>`).join(""));
-$("route").addEventListener("change", e => chooseRoute(e.target.value, true));
-$("route-panel").addEventListener("toggle", () => Map2.resize(), true);   // Stationsliste auf/zu ändert die Kartenhöhe
-$("route-panel").addEventListener("click", e => {
-  const b = e.target.closest("[data-stop]");
-  if (b) Map2.focusStop(+b.dataset.stop);
-});
-{ let saved = ""; try { saved = localStorage.getItem(ROUTE_KEY) || ""; } catch (e) {} if (saved) chooseRoute(saved, true); }
 
 /* ---------- events ---------- */
 document.addEventListener("click", e => {
